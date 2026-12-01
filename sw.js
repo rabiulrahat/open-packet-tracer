@@ -1,6 +1,5 @@
-const CACHE_NAME = 'openpt-shell-v2';
+const CACHE_NAME = 'openpt-shell-v3';
 const SHELL_ASSETS = ['./', './index.html'];
-const CDN_ASSETS = ['https://cdn.tailwindcss.com/3.4.17'];
 const BYPASS_HOSTS = new Set([
   'generativelanguage.googleapis.com',
   'openrouter.ai',
@@ -8,28 +7,10 @@ const BYPASS_HOSTS = new Set([
   'api.groq.com'
 ]);
 
-async function fetchCdnWithFallback(url) {
-  try {
-    const res = await fetch(url);
-    if (res && res.ok) return res;
-  } catch (_) {
-    // Fall back to opaque no-cors fetch below
-  }
-  return fetch(new Request(url, { mode: 'no-cors' }));
-}
-
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
     await cache.addAll(SHELL_ASSETS);
-    await Promise.allSettled(
-      CDN_ASSETS.map(async (url) => {
-        const res = await fetchCdnWithFallback(url);
-        if (res && (res.ok || res.type === 'opaque')) {
-          await cache.put(url, res.clone());
-        }
-      })
-    );
     await self.skipWaiting();
   })());
 });
@@ -76,32 +57,6 @@ self.addEventListener('fetch', (event) => {
         if (cached) return cached;
         return caches.match('./index.html');
       }
-    })());
-    return;
-  }
-
-  if (url.hostname === 'cdn.tailwindcss.com') {
-    event.respondWith((async () => {
-      const cache = await caches.open(CACHE_NAME);
-      const cached = await cache.match(event.request);
-      const revalidate = (async () => {
-        try {
-          const res = await fetchCdnWithFallback(event.request.url);
-          if (res && (res.ok || res.type === 'opaque')) {
-            await cache.put(event.request, res.clone());
-          }
-          return res;
-        } catch (_) {
-          return null;
-        }
-      })();
-      if (cached) {
-        event.waitUntil(revalidate);
-        return cached;
-      }
-      const fresh = await revalidate;
-      if (fresh) return fresh;
-      return fetch(event.request);
     })());
   }
 });

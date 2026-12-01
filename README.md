@@ -4,9 +4,14 @@
 
 OpenPacketTracer turns natural-language networking prompts (or AI-generated topology code) directly into native **Cisco Packet Tracer 9.0.1.0858** `.pkt` and `.pkz` lab files—complete with IOS router/switch configs, VLAN databases, DHCP pools, ACLs, auto-provisioned WLC-3504 SSIDs, pre-powered LAP-PT access points, and pre-paired `WPC300N` wireless laptops.
 
+## Quick Start
+
+1. **Use Online (GitHub Pages):** Open [rabiulrahat.github.io/open-packet-tracer](https://rabiulrahat.github.io/open-packet-tracer/).
+2. **Run Locally as a Single Offline File:** Download `open-packet-tracer.html` from the [Latest GitHub Release](https://github.com/rabiulrahat/open-packet-tracer/releases/latest) and open it directly in your browser (zero external scripts, zero build tools required).
+
 ## Features
 - **100% Browser-Side Compiler:** Pure-JS Twofish-128 Crypto++ EAX + Qt `qCompress` `.pkt` encoder and `.pkz` archive packager—no backend server required.
-- **Free Gemini API (BYOK) + Paste AI Code Mode:** Use your own free [Google AI Studio](https://aistudio.google.com/apikey) Gemini key (stored only in your browser's `localStorage`), any OpenAI-compatible HTTPS endpoint, or paste code from any AI with zero API key.
+- **Free Gemini API (BYOK) + Code Mode:** Use your own free [Google AI Studio](https://aistudio.google.com/apikey) Gemini key, any OpenAI-compatible HTTPS endpoint, or paste code from any AI with zero API key.
 - **Auto-Provisioned Cisco Topologies:** Supports `2911`, `2960-24TT`, `WLC-3504`, `LAP-PT`, `Server-PT`, `PC-PT`, `Laptop-PT`, and `Laptop-PT-Wireless` (`WPC300N`), with automatic `interface range` expansion, 1-to-1 Physical Workspace mapping, and WLC VLAN/WLAN auto-setup.
 - **Custom `+Seed` Support:** Drop in any `.pkt` saved from your own Packet Tracer version to target that exact version or add new device models.
 - **Browser Cache & Offline Support:** IndexedDB persists your labs, compiled `.pkt`/`.pkz` builds, custom seeds, and optional AI response cache, paired with a lightweight Service Worker (`sw.js`) for offline app-shell caching.
@@ -23,8 +28,12 @@ OpenPacketTracer turns natural-language networking prompts (or AI-generated topo
 - Connect your GitHub repository (or drag and drop this folder directly into [Netlify Drop](https://app.netlify.com/drop)).
 - Leave **Build command** empty and set **Output / Publish directory** to `.` (root).
 
-## Security Note
-Your Gemini API key is saved only in your own browser (`localStorage`) and is never hardcoded in `index.html` or committed to GitHub.
+## Security Architecture
+- **Non-Evaluating PTBuilder Parser:** AI-generated and pasted topology scripts are parsed by a strict recursive-descent literal parser—never `eval` or `new Function`.
+- **Zero Third-Party Scripts & Strict CSP:** All CSS is compiled and inlined statically with zero external `<script src>` dependencies, enforced by a strict `Content-Security-Policy` (`default-src 'none'`, no `unsafe-eval`, `script-src-attr 'none'`, `no-referrer`).
+- **Safe API Key Storage:** Keys default to **Session-only** (`sessionStorage`, cleared when the tab closes), with **Memory-only** and **Passphrase-Encrypted (`AES-256-GCM` + `PBKDF2` 210k iterations)** options. Keys are never stored in plaintext in `localStorage`.
+- **Header-Only Auth & Secret Scrubbing:** API keys are sent strictly in HTTPS request headers (`x-goog-api-key` / `Authorization: Bearer`), never in URL query strings, and error messages are scrubbed before rendering.
+- **Local Single-File Isolation:** Download `open-packet-tracer.html` from Releases to audit and run your own local copy isolated from shared hosting origins.
 
 ## License
 MIT License — see [LICENSE](LICENSE).
