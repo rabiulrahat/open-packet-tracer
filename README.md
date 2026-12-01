@@ -4,6 +4,8 @@
 
 OpenPacketTracer turns natural-language networking prompts (or AI-generated topology code) directly into native **Cisco Packet Tracer 9.0.1.0858** `.pkt` and `.pkz` lab files—complete with IOS router/switch configs, VLAN databases, DHCP pools, ACLs, auto-provisioned WLC-3504 SSIDs, pre-powered LAP-PT access points, and pre-paired `WPC300N` wireless laptops.
 
+![OpenPacketTracer UI Preview](assets/preview.png)
+
 ## Quick Start
 
 1. **Use Online (GitHub Pages):** Open [rabiulrahat.github.io/open-packet-tracer](https://rabiulrahat.github.io/open-packet-tracer/).
