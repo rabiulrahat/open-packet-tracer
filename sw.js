@@ -1,4 +1,4 @@
-const CACHE_NAME = 'openpt-shell-v3';
+const CACHE_NAME = 'openpt-shell-v4';
 const SHELL_ASSETS = ['./', './index.html'];
 const BYPASS_HOSTS = new Set([
   'generativelanguage.googleapis.com',

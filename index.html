@@ -6,34 +6,41 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https:; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';" />
   <meta name="referrer" content="no-referrer" />
   <title>OpenPacketTracer — AI Cisco Packet Tracer Lab Studio (.pkt / .pkz)</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f97316' stroke-width='2.2'%3E%3Ccircle cx='6' cy='6' r='2.5'/%3E%3Ccircle cx='18' cy='6' r='2.5'/%3E%3Ccircle cx='12' cy='18' r='2.5'/%3E%3Cpath d='M8.2 7.2L11 15.8M15.8 7.2L13 15.8M8.5 6h7'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M12 2.2L20.5 7.1V16.9L12 21.8L3.5 16.9V7.1L12 2.2Z' fill='%230c1929' stroke='%2322d3ee' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M12 5.6L17.4 8.7L12 11.8L6.6 8.7L12 5.6Z' fill='%2322d3ee' fill-opacity='0.28' stroke='%2322d3ee' stroke-width='1.4' stroke-linejoin='round'/%3E%3Cpath d='M6.6 8.7V15.1L12 18.2L17.4 15.1V8.7M12 11.8V18.2' stroke='%2338bdf8' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='11.8' r='1.8' fill='%2322d3ee'/%3E%3Ccircle cx='12' cy='5.6' r='1.2' fill='%23e0f2fe'/%3E%3Ccircle cx='6.6' cy='15.1' r='1.2' fill='%2334d399'/%3E%3Ccircle cx='17.4' cy='15.1' r='1.2' fill='%2334d399'/%3E%3C/svg%3E" />
   <style id="tw-static">
-*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.static{position:static}.fixed{position:fixed}.relative{position:relative}.inset-0{inset:0}.inset-y-0{top:0;bottom:0}.bottom-5{bottom:1.25rem}.left-0{left:0}.right-0{right:0}.right-5{right:1.25rem}.z-30{z-index:30}.z-50{z-index:50}.mx-1\.5{margin-left:.375rem;margin-right:.375rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.ml-0\.5{margin-left:.125rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-5{margin-top:1.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.h-10{height:2.5rem}.h-2{height:.5rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-72{height:18rem}.h-9{height:2.25rem}.h-screen{height:100vh}.max-h-40{max-height:10rem}.max-h-48{max-height:12rem}.max-h-\[75vh\]{max-height:75vh}.min-h-0{min-height:0}.min-h-\[1rem\]{min-height:1rem}.min-h-full{min-height:100%}.w-10{width:2.5rem}.w-2{width:.5rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-60{width:15rem}.w-7{width:1.75rem}.w-80{width:20rem}.w-9{width:2.25rem}.w-full{width:100%}.w-screen{width:100vw}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-\[165px\]{max-width:165px}.max-w-\[85\%\]{max-width:85%}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize-none{resize:none}.resize{resize:both}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-np-border\/70>:not([hidden])~:not([hidden]){border-color:rgba(46,48,55,.7)}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-500\/30{border-color:rgba(245,158,11,.3)}.border-emerald-500\/25{border-color:rgba(16,185,129,.25)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-np-accent\/30{border-color:rgba(249,115,22,.3)}.border-np-accent\/40{border-color:rgba(249,115,22,.4)}.border-np-border{--tw-border-opacity:1;border-color:rgb(46 48 55/var(--tw-border-opacity,1))}.border-np-border\/60{border-color:rgba(46,48,55,.6)}.border-np-border\/70{border-color:rgba(46,48,55,.7)}.border-rose-500\/30{border-color:rgba(244,63,94,.3)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-sky-500\/30{border-color:rgba(14,165,233,.3)}.bg-\[\#0d0f13\]{--tw-bg-opacity:1;background-color:rgb(13 15 19/var(--tw-bg-opacity,1))}.bg-\[\#0e1014\]{--tw-bg-opacity:1;background-color:rgb(14 16 20/var(--tw-bg-opacity,1))}.bg-\[\#0f1115\]{--tw-bg-opacity:1;background-color:rgb(15 17 21/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-emerald-950\/95{background-color:rgba(2,44,34,.95)}.bg-np-accent{--tw-bg-opacity:1;background-color:rgb(249 115 22/var(--tw-bg-opacity,1))}.bg-np-accent\/15{background-color:rgba(249,115,22,.15)}.bg-np-accent\/20{background-color:rgba(249,115,22,.2)}.bg-np-bg{--tw-bg-opacity:1;background-color:rgb(19 20 22/var(--tw-bg-opacity,1))}.bg-np-bg\/40{background-color:rgba(19,20,22,.4)}.bg-np-bg\/90{background-color:rgba(19,20,22,.9)}.bg-np-card{--tw-bg-opacity:1;background-color:rgb(34 36 41/var(--tw-bg-opacity,1))}.bg-np-card\/95{background-color:rgba(34,36,41,.95)}.bg-np-hover{--tw-bg-opacity:1;background-color:rgb(41 43 49/var(--tw-bg-opacity,1))}.bg-np-panel{--tw-bg-opacity:1;background-color:rgb(28 29 33/var(--tw-bg-opacity,1))}.bg-np-sidebar{--tw-bg-opacity:1;background-color:rgb(24 25 28/var(--tw-bg-opacity,1))}.bg-rose-500\/10{background-color:rgba(244,63,94,.1)}.bg-rose-950\/95{background-color:rgba(76,5,25,.95)}.bg-sky-500\/15{background-color:rgba(14,165,233,.15)}.bg-transparent{background-color:transparent}.bg-gradient-to-t{background-image:linear-gradient(to top,var(--tw-gradient-stops))}.from-np-bg{--tw-gradient-from:#131416 var(--tw-gradient-from-position);--tw-gradient-to:rgba(19,20,22,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-np-bg{--tw-gradient-to:rgba(19,20,22,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#131416 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.p-0\.5{padding:.125rem}.p-1{padding:.25rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:.25rem}.pb-1\.5{padding-bottom:.375rem}.pb-2{padding-bottom:.5rem}.pb-2\.5{padding-bottom:.625rem}.pb-3{padding-bottom:.75rem}.pb-4{padding-bottom:1rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace}.font-sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-np-accent{--tw-text-opacity:1;color:rgb(249 115 22/var(--tw-text-opacity,1))}.text-np-muted{--tw-text-opacity:1;color:rgb(156 163 175/var(--tw-text-opacity,1))}.text-np-text{--tw-text-opacity:1;color:rgb(236 238 242/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.underline-offset-2{text-underline-offset:2px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-np-muted::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(156 163 175/var(--tw-placeholder-opacity,1))}.placeholder-np-muted::placeholder{--tw-placeholder-opacity:1;color:rgb(156 163 175/var(--tw-placeholder-opacity,1))}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.focus-within\:border-np-accent\/60:focus-within{border-color:rgba(249,115,22,.6)}.hover\:border-np-accent\/50:hover{border-color:rgba(249,115,22,.5)}.hover\:border-np-accent\/60:hover{border-color:rgba(249,115,22,.6)}.hover\:bg-emerald-500\/25:hover{background-color:rgba(16,185,129,.25)}.hover\:bg-emerald-500\/30:hover{background-color:rgba(16,185,129,.3)}.hover\:bg-np-accent\/25:hover{background-color:rgba(249,115,22,.25)}.hover\:bg-np-card:hover{--tw-bg-opacity:1;background-color:rgb(34 36 41/var(--tw-bg-opacity,1))}.hover\:bg-np-hover:hover{--tw-bg-opacity:1;background-color:rgb(41 43 49/var(--tw-bg-opacity,1))}.hover\:bg-orange-500:hover{--tw-bg-opacity:1;background-color:rgb(249 115 22/var(--tw-bg-opacity,1))}.hover\:bg-rose-500\/20:hover{background-color:rgba(244,63,94,.2)}.hover\:text-rose-400:hover{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:border-np-accent:focus{--tw-border-opacity:1;border-color:rgb(249 115 22/var(--tw-border-opacity,1))}.focus\:border-np-accent\/60:focus{border-color:rgba(249,115,22,.6)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-0:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.disabled\:opacity-50:disabled{opacity:.5}.group:hover .group-hover\:text-np-accent{--tw-text-opacity:1;color:rgb(249 115 22/var(--tw-text-opacity,1))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width:640px){.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width:1024px){.lg\:flex{display:flex}.lg\:inline-flex{display:inline-flex}.lg\:hidden{display:none}}@media (min-width:1280px){.xl\:w-96{width:24rem}}
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-y-0{top:0;bottom:0}.-right-1{right:-.25rem}.-right-1\.5{right:-.375rem}.-top-1{top:-.25rem}.-top-1\.5{top:-.375rem}.bottom-5{bottom:1.25rem}.left-0{left:0}.right-0{right:0}.right-4{right:1rem}.right-5{right:1.25rem}.top-4{top:1rem}.z-30{z-index:30}.z-50{z-index:50}.mx-1{margin-left:.25rem;margin-right:.25rem}.mx-1\.5{margin-left:.375rem;margin-right:.375rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.ml-0{margin-left:0}.ml-0\.5{margin-left:.125rem}.ml-1{margin-left:.25rem}.mt-0{margin-top:0}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-5{margin-top:1.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.h-0\.5{height:.125rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-28{height:7rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-72{height:18rem}.h-9{height:2.25rem}.h-\[340px\]{height:340px}.h-full{height:100%}.h-screen{height:100vh}.max-h-40{max-height:10rem}.max-h-48{max-height:12rem}.max-h-\[75vh\]{max-height:75vh}.max-h-\[85vh\]{max-height:85vh}.max-h-\[90vh\]{max-height:90vh}.min-h-0{min-height:0}.min-h-\[1rem\]{min-height:1rem}.min-h-full{min-height:100%}.w-10{width:2.5rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-60{width:15rem}.w-7{width:1.75rem}.w-80{width:20rem}.w-9{width:2.25rem}.w-96{width:24rem}.w-full{width:100%}.w-screen{width:100vw}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-\[165px\]{max-width:165px}.max-w-\[85\%\]{max-width:85%}.max-w-\[90vw\]{max-width:90vw}.max-w-full{max-width:100%}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize-none{resize:none}.resize{resize:both}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-np-border>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(34 49 77/var(--tw-divide-opacity,1))}.divide-np-border\/70>:not([hidden])~:not([hidden]){border-color:rgba(34,49,77,.7)}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11/var(--tw-border-opacity,1))}.border-amber-500\/30{border-color:rgba(245,158,11,.3)}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-emerald-500\/25{border-color:rgba(16,185,129,.25)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-np-accent{--tw-border-opacity:1;border-color:rgb(34 211 238/var(--tw-border-opacity,1))}.border-np-accent\/25{border-color:rgba(34,211,238,.25)}.border-np-accent\/30{border-color:rgba(34,211,238,.3)}.border-np-accent\/40{border-color:rgba(34,211,238,.4)}.border-np-accent\/50{border-color:rgba(34,211,238,.5)}.border-np-border{--tw-border-opacity:1;border-color:rgb(34 49 77/var(--tw-border-opacity,1))}.border-np-border\/60{border-color:rgba(34,49,77,.6)}.border-np-border\/70{border-color:rgba(34,49,77,.7)}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-rose-500\/30{border-color:rgba(244,63,94,.3)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-sky-500{--tw-border-opacity:1;border-color:rgb(14 165 233/var(--tw-border-opacity,1))}.border-sky-500\/30{border-color:rgba(14,165,233,.3)}.bg-\[\#060a11\]{--tw-bg-opacity:1;background-color:rgb(6 10 17/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.bg-black\/70{background-color:rgba(0,0,0,.7)}.bg-black\/85{background-color:rgba(0,0,0,.85)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-emerald-950{--tw-bg-opacity:1;background-color:rgb(2 44 34/var(--tw-bg-opacity,1))}.bg-emerald-950\/95{background-color:rgba(2,44,34,.95)}.bg-np-accent{--tw-bg-opacity:1;background-color:rgb(34 211 238/var(--tw-bg-opacity,1))}.bg-np-accent\/15{background-color:rgba(34,211,238,.15)}.bg-np-bg{--tw-bg-opacity:1;background-color:rgb(8 12 20/var(--tw-bg-opacity,1))}.bg-np-bg\/40{background-color:rgba(8,12,20,.4)}.bg-np-bg\/90{background-color:rgba(8,12,20,.9)}.bg-np-card{--tw-bg-opacity:1;background-color:rgb(21 32 51/var(--tw-bg-opacity,1))}.bg-np-card\/90{background-color:rgba(21,32,51,.9)}.bg-np-card\/95{background-color:rgba(21,32,51,.95)}.bg-np-hover{--tw-bg-opacity:1;background-color:rgb(28 42 66/var(--tw-bg-opacity,1))}.bg-np-panel{--tw-bg-opacity:1;background-color:rgb(16 24 39/var(--tw-bg-opacity,1))}.bg-np-panel\/50{background-color:rgba(16,24,39,.5)}.bg-np-panel\/80{background-color:rgba(16,24,39,.8)}.bg-np-panel\/95{background-color:rgba(16,24,39,.95)}.bg-np-sidebar{--tw-bg-opacity:1;background-color:rgb(12 18 30/var(--tw-bg-opacity,1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-rose-500\/10{background-color:rgba(244,63,94,.1)}.bg-rose-950{--tw-bg-opacity:1;background-color:rgb(76 5 25/var(--tw-bg-opacity,1))}.bg-rose-950\/95{background-color:rgba(76,5,25,.95)}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-500\/15{background-color:rgba(14,165,233,.15)}.bg-transparent{background-color:transparent}.bg-gradient-to-t{background-image:linear-gradient(to top,var(--tw-gradient-stops))}.from-np-bg{--tw-gradient-from:#080c14 var(--tw-gradient-from-position);--tw-gradient-to:rgba(8,12,20,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-np-bg{--tw-gradient-to:rgba(8,12,20,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#080c14 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.p-0{padding:0}.p-0\.5{padding:.125rem}.p-1{padding:.25rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0{padding-top:0;padding-bottom:0}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-1{padding-bottom:.25rem}.pb-1\.5{padding-bottom:.375rem}.pb-2{padding-bottom:.5rem}.pb-2\.5{padding-bottom:.625rem}.pb-3{padding-bottom:.75rem}.pb-4{padding-bottom:1rem}.pt-0\.5{padding-top:.125rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:JetBrains Mono,ui-monospace,SFMono-Regular,Menlo,monospace}.font-sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-np-accent{--tw-text-opacity:1;color:rgb(34 211 238/var(--tw-text-opacity,1))}.text-np-muted{--tw-text-opacity:1;color:rgb(132 150 176/var(--tw-text-opacity,1))}.text-np-text{--tw-text-opacity:1;color:rgb(230 237 247/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.underline-offset-2{text-underline-offset:2px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-np-muted::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(132 150 176/var(--tw-placeholder-opacity,1))}.placeholder-np-muted::placeholder{--tw-placeholder-opacity:1;color:rgb(132 150 176/var(--tw-placeholder-opacity,1))}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.drop-shadow-\[0_0_16px_rgba\(34\2c 211\2c 238\2c 0\.28\)\]{--tw-drop-shadow:drop-shadow(0 0 16px rgba(34,211,238,.28))}.drop-shadow-\[0_0_16px_rgba\(34\2c 211\2c 238\2c 0\.28\)\],.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.focus-within\:border-np-accent\/60:focus-within{border-color:rgba(34,211,238,.6)}.hover\:border-np-accent\/50:hover{border-color:rgba(34,211,238,.5)}.hover\:border-np-accent\/60:hover{border-color:rgba(34,211,238,.6)}.hover\:bg-cyan-300:hover{--tw-bg-opacity:1;background-color:rgb(103 232 249/var(--tw-bg-opacity,1))}.hover\:bg-emerald-500\/25:hover{background-color:rgba(16,185,129,.25)}.hover\:bg-emerald-500\/30:hover{background-color:rgba(16,185,129,.3)}.hover\:bg-np-accent\/25:hover{background-color:rgba(34,211,238,.25)}.hover\:bg-np-card:hover{--tw-bg-opacity:1;background-color:rgb(21 32 51/var(--tw-bg-opacity,1))}.hover\:bg-np-hover:hover{--tw-bg-opacity:1;background-color:rgb(28 42 66/var(--tw-bg-opacity,1))}.hover\:bg-rose-500\/20:hover{background-color:rgba(244,63,94,.2)}.hover\:text-np-accent:hover{--tw-text-opacity:1;color:rgb(34 211 238/var(--tw-text-opacity,1))}.hover\:text-rose-400:hover{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:border-np-accent:focus{--tw-border-opacity:1;border-color:rgb(34 211 238/var(--tw-border-opacity,1))}.focus\:border-np-accent\/60:focus{border-color:rgba(34,211,238,.6)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-0:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.disabled\:opacity-50:disabled{opacity:.5}.group:hover .group-hover\:text-np-accent{--tw-text-opacity:1;color:rgb(34 211 238/var(--tw-text-opacity,1))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width:640px){.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width:1024px){.lg\:flex{display:flex}.lg\:inline-flex{display:inline-flex}.lg\:hidden{display:none}.lg\:w-80{width:20rem}.lg\:flex-row{flex-direction:row}.lg\:border-l{border-left-width:1px}.lg\:border-t-0{border-top-width:0}}@media (min-width:1280px){.xl\:w-\[440px\]{width:440px}}
   </style>
   <style>
     * { box-sizing: border-box; }
-    html, body { height: 100%; margin: 0; background: #131416; color: #eceef2; }
+    html, body { height: 100%; margin: 0; background: #080c14; color: #e6edf7; }
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: #32353d; border-radius: 999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #464a55; }
-    .md-prose h3 { font-size: 0.95rem; font-weight: 600; color: #f3f4f6; margin: 1rem 0 0.45rem; }
-    .md-prose p { margin: 0.45rem 0; line-height: 1.6; color: #d1d5db; font-size: 0.9rem; }
-    .md-prose ol, .md-prose ul { margin: 0.4rem 0 0.75rem 1.25rem; color: #d1d5db; font-size: 0.89rem; line-height: 1.65; }
+    ::-webkit-scrollbar-thumb { background: #1e2d47; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #314870; }
+    .workspace-ambient {
+      background-image: radial-gradient(ellipse 65% 36% at 50% 0%, rgba(34, 211, 238, 0.08), transparent 72%);
+    }
+    .md-prose h3 { font-size: 0.95rem; font-weight: 600; color: #f1f5f9; margin: 1rem 0 0.45rem; }
+    .md-prose p { margin: 0.45rem 0; line-height: 1.6; color: #cbd5e1; font-size: 0.9rem; }
+    .md-prose ol, .md-prose ul { margin: 0.4rem 0 0.75rem 1.25rem; color: #cbd5e1; font-size: 0.89rem; line-height: 1.65; }
     .md-prose ol { list-style-type: decimal; }
     .md-prose ul { list-style-type: disc; }
     .md-prose li { margin: 0.25rem 0; }
     .md-prose code {
-      background: #252830; color: #f8fafc; padding: 0.12rem 0.4rem;
-      border-radius: 0.35rem; font-size: 0.8rem; border: 1px solid #353945;
+      background: #131e30; color: #7dd3fc; padding: 0.12rem 0.4rem;
+      border-radius: 0.35rem; font-size: 0.8rem; border: 1px solid #243654;
       font-family: 'JetBrains Mono', ui-monospace, monospace;
     }
     .md-prose pre {
-      background: #101114; border: 1px solid #2e3037; border-radius: 0.6rem;
+      background: #060a11; border: 1px solid #1d2c47; border-radius: 0.6rem;
       padding: 0.75rem 0.9rem; overflow-x: auto; margin: 0.65rem 0;
     }
     .md-prose pre code { background: transparent; border: none; padding: 0; color: #cbd5e1; font-size: 0.78rem; }
-    .topo-node { cursor: pointer; }
+    .topo-node { cursor: grab; }
+    .topo-node:active { cursor: grabbing; }
+    .topo-canvas { cursor: grab; touch-action: none; }
+    .topo-canvas.dragging { cursor: grabbing; }
+    .topo-node:hover .topo-node-ring { stroke-opacity: 0.9; }
     .pulse-dot { animation: pulseDot 1.4s infinite ease-in-out; }
     @keyframes pulseDot { 0%, 100% { opacity: .35; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.15); } }
     details > summary::-webkit-details-marker { display: none; }
@@ -48,11 +55,17 @@
       <button id="btnMobileLeft" class="p-1.5 rounded-lg hover:bg-np-hover text-np-muted hover:text-white" title="Toggle Labs Sidebar">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
-      <div class="flex items-center gap-1.5">
-        <span class="w-6 h-6 rounded-md bg-np-accent/20 text-np-accent flex items-center justify-center">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.2 7.2L11 15.8M15.8 7.2L13 15.8M8.5 6h7"/></svg>
-        </span>
-        <span class="font-semibold text-sm tracking-tight">OpenPacketTracer</span>
+      <div class="flex items-center gap-2">
+        <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2.2L20.5 7.1V16.9L12 21.8L3.5 16.9V7.1L12 2.2Z" fill="#0c1929" stroke="#22d3ee" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M12 5.6L17.4 8.7L12 11.8L6.6 8.7L12 5.6Z" fill="#22d3ee" fill-opacity="0.28" stroke="#22d3ee" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M6.6 8.7V15.1L12 18.2L17.4 15.1V8.7M12 11.8V18.2" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="12" cy="11.8" r="1.8" fill="#22d3ee"/>
+          <circle cx="12" cy="5.6" r="1.2" fill="#e0f2fe"/>
+          <circle cx="6.6" cy="15.1" r="1.2" fill="#34d399"/>
+          <circle cx="17.4" cy="15.1" r="1.2" fill="#34d399"/>
+        </svg>
+        <span class="font-semibold text-sm tracking-tight text-white">Open<span class="text-np-accent">PacketTracer</span></span>
       </div>
     </div>
     <div class="flex items-center gap-1.5">
@@ -68,12 +81,21 @@
 
     <!-- LEFT SIDEBAR -->
     <aside id="leftSidebar" class="hidden lg:flex flex-col w-60 shrink-0 bg-np-sidebar border-r border-np-border z-30">
-      <div class="px-4 py-3 flex items-center justify-between border-b border-np-border/60">
+      <div class="px-3.5 py-3 flex items-center justify-between border-b border-np-border/60">
         <div class="flex items-center gap-2.5">
-          <div class="w-7 h-7 rounded-lg bg-np-accent/15 text-np-accent flex items-center justify-center border border-np-accent/30">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.2 7.2L11 15.8M15.8 7.2L13 15.8M8.5 6h7"/></svg>
+          <svg class="w-7 h-7 shrink-0" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.2L20.5 7.1V16.9L12 21.8L3.5 16.9V7.1L12 2.2Z" fill="#0c1929" stroke="#22d3ee" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M12 5.6L17.4 8.7L12 11.8L6.6 8.7L12 5.6Z" fill="#22d3ee" fill-opacity="0.28" stroke="#22d3ee" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M6.6 8.7V15.1L12 18.2L17.4 15.1V8.7M12 11.8V18.2" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="11.8" r="1.8" fill="#22d3ee"/>
+            <circle cx="12" cy="5.6" r="1.2" fill="#e0f2fe"/>
+            <circle cx="6.6" cy="15.1" r="1.2" fill="#34d399"/>
+            <circle cx="17.4" cy="15.1" r="1.2" fill="#34d399"/>
+          </svg>
+          <div>
+            <span class="font-semibold text-sm tracking-tight text-white leading-tight block">Open<span class="text-np-accent">PacketTracer</span></span>
+            <span class="text-[10px] text-np-muted tracking-wide block leading-tight">Lab Studio · PT 9.0</span>
           </div>
-          <span class="font-semibold text-sm tracking-tight text-white">OpenPacketTracer</span>
         </div>
         <button id="btnCloseLeftMobile" class="lg:hidden p-1 rounded hover:bg-np-hover text-np-muted">✕</button>
       </div>
@@ -117,7 +139,7 @@
     </aside>
 
     <!-- CENTER CHAT & AI LAB BUILDER -->
-    <main class="flex-1 flex flex-col min-w-0 bg-np-bg">
+    <main class="flex-1 flex flex-col min-w-0 bg-np-bg workspace-ambient">
       <!-- Chat Header -->
       <div class="px-4 py-2.5 border-b border-np-border/70 flex items-center justify-between gap-2 shrink-0 bg-np-bg/90">
         <div class="flex items-center gap-2.5 min-w-0">
@@ -148,8 +170,9 @@
       <!-- Composer Bar -->
       <div class="px-4 sm:px-6 pb-4 pt-2 shrink-0 bg-gradient-to-t from-np-bg via-np-bg to-transparent">
         <div class="max-w-3xl mx-auto">
-          <div class="rounded-2xl bg-np-panel border border-np-border focus-within:border-np-accent/60 transition shadow-lg">
-            <textarea id="composerInput" rows="1" placeholder="Describe a Cisco Packet Tracer lab..." class="w-full bg-transparent px-4 pt-3 pb-1.5 text-sm text-white placeholder-np-muted focus:outline-none resize-none max-h-40 leading-relaxed"></textarea>
+          <div id="composerCard" class="rounded-2xl bg-np-panel/95 border border-np-border focus-within:border-np-accent/60 transition shadow-xl">
+            <div id="composerImageStrip" class="hidden px-3 pt-3 flex flex-wrap gap-2"></div>
+            <textarea id="composerInput" rows="1" placeholder="Describe a Cisco Packet Tracer lab or paste a diagram..." class="w-full bg-transparent px-4 pt-3 pb-1.5 text-sm text-white placeholder-np-muted focus:outline-none resize-none max-h-40 leading-relaxed"></textarea>
             <div class="px-3 pb-2.5 pt-1 flex items-center justify-between gap-2">
               <div class="flex items-center gap-2 min-w-0">
                 <div class="inline-flex rounded-lg bg-np-bg p-0.5 border border-np-border text-[11px] shrink-0">
@@ -157,6 +180,10 @@
                   <button id="modeCodeBtn" class="px-2 py-0.5 rounded-md font-medium transition text-np-muted hover:text-white">Code</button>
                 </div>
                 <div id="composerAiControls" class="flex items-center gap-1.5 min-w-0">
+                  <button id="btnAttachImage" type="button" class="p-1.5 rounded-lg hover:bg-np-hover text-np-muted hover:text-np-accent transition shrink-0" title="Attach topology picture (or paste/drop image)">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 19"/></svg>
+                  </button>
+                  <input id="imageFileInput" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple class="hidden" />
                   <button id="btnComposerSettings" class="p-1.5 rounded-lg hover:bg-np-hover text-np-muted hover:text-white transition shrink-0" title="API & Cache Settings">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/></svg>
                   </button>
@@ -171,7 +198,7 @@
                   <button id="btnComposerCopyPrompt" class="px-2 py-1 rounded-lg bg-np-card hover:bg-np-hover border border-np-border text-[11px] text-np-muted hover:text-white transition">Copy prompt</button>
                 </div>
               </div>
-              <button id="btnSend" class="px-3.5 py-1.5 rounded-xl bg-np-accent hover:bg-orange-500 text-white text-xs font-semibold flex items-center gap-1.5 transition disabled:opacity-50 shrink-0">
+              <button id="btnSend" class="px-3.5 py-1.5 rounded-xl bg-np-accent hover:bg-cyan-300 text-slate-950 text-xs font-semibold flex items-center gap-1.5 transition disabled:opacity-50 shrink-0">
                 <span id="btnSendLabel">Build</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
               </button>
@@ -182,7 +209,7 @@
     </main>
 
     <!-- RIGHT PANEL — LAB CONTEXT (INSPECTOR) -->
-    <aside id="rightPanel" class="hidden flex-col w-80 xl:w-96 shrink-0 bg-np-sidebar border-l border-np-border z-30">
+    <aside id="rightPanel" class="hidden flex-col w-96 xl:w-[440px] shrink-0 bg-np-sidebar border-l border-np-border z-30">
       <div class="px-4 py-3 flex items-center justify-between border-b border-np-border/70">
         <span class="text-sm font-semibold text-white">Inspector</span>
         <button id="btnCloseRight" class="p-1 rounded hover:bg-np-hover text-np-muted hover:text-white" title="Close Inspector">✕</button>
@@ -219,14 +246,30 @@
 
         <!-- TAB 2: TOPOLOGY -->
         <div id="tab-topology" class="ctx-pane hidden space-y-3">
-          <div class="rounded-xl bg-[#0f1115] border border-np-border overflow-hidden">
-            <div class="px-3 py-2 border-b border-np-border/70 flex items-center justify-between text-[11px] text-np-muted">
-              <span id="topoStatsText">0 devices · 0 links</span>
-              <button id="btnResetTopo" class="text-np-accent hover:underline">Fit View</button>
+          <div class="rounded-xl bg-[#060a11] border border-np-border overflow-hidden shadow-lg">
+            <div class="px-3 py-2 border-b border-np-border/70 bg-np-panel/80 flex items-center justify-between gap-2 text-[11px]">
+              <span id="topoStatsText" class="text-np-muted font-medium">0 devices · 0 links</span>
+              <div class="flex items-center gap-1">
+                <button id="btnTopoZoomOut" type="button" class="px-1.5 py-0.5 rounded bg-np-card hover:bg-np-hover border border-np-border text-np-text transition" title="Zoom out">−</button>
+                <button id="btnTopoZoomIn" type="button" class="px-1.5 py-0.5 rounded bg-np-card hover:bg-np-hover border border-np-border text-np-text transition" title="Zoom in">+</button>
+                <button id="btnResetTopo" type="button" class="px-2 py-0.5 rounded bg-np-card hover:bg-np-hover border border-np-border text-np-accent font-medium transition" title="Fit topology to view">Fit</button>
+                <button id="btnTopoTogglePorts" type="button" class="px-2 py-0.5 rounded bg-np-card hover:bg-np-hover border border-np-accent/50 text-np-accent font-medium transition" title="Toggle port labels">Ports</button>
+                <button id="btnTopoExpand" type="button" class="p-1 rounded bg-np-card hover:bg-np-hover border border-np-border text-np-muted hover:text-white transition" title="Fullscreen Topology">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
             </div>
-            <svg id="topoSvg" viewBox="0 0 960 620" class="w-full h-72 select-none bg-[#0d0f13]"></svg>
+            <svg id="topoSvg" viewBox="0 0 960 620" class="topo-canvas w-full h-[340px] select-none bg-[#060a11] block"></svg>
+            <div class="px-3 py-1.5 border-t border-np-border/60 bg-np-panel/50 flex flex-wrap items-center justify-between gap-2 text-[10px] text-np-muted">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-0.5 bg-sky-400 inline-block"></span>Straight</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-0.5 bg-amber-400 inline-block"></span>Cross/Trunk</span>
+                <span class="inline-flex items-center gap-1"><span class="w-2.5 h-0.5 bg-emerald-400 inline-block"></span>Wi-Fi</span>
+              </div>
+              <span>Drag · Scroll zoom · Click node</span>
+            </div>
           </div>
-          <div id="selectedDeviceCard" class="rounded-xl bg-np-card border border-np-border p-3 text-xs space-y-2">
+          <div id="selectedDeviceCard" class="rounded-xl bg-np-card border border-np-border p-3 text-xs space-y-2.5">
             <div class="text-np-muted">Click any device on the topology to inspect its IP, ports, and IOS running-config.</div>
           </div>
         </div>
@@ -237,10 +280,10 @@
             <span class="text-xs font-medium text-np-muted">PTBuilder Script</span>
             <div class="flex items-center gap-1.5">
               <button id="btnCopyCode" class="px-2 py-1 rounded-md bg-np-card hover:bg-np-hover border border-np-border text-[11px] text-np-muted hover:text-white">Copy</button>
-              <button id="btnRebuildCode" class="px-2.5 py-1 rounded-md bg-np-accent hover:bg-orange-500 text-white text-[11px] font-semibold">Rebuild</button>
+              <button id="btnRebuildCode" class="px-2.5 py-1 rounded-md bg-np-accent hover:bg-cyan-300 text-slate-950 text-[11px] font-semibold">Rebuild</button>
             </div>
           </div>
-          <textarea id="codeEditor" rows="16" spellcheck="false" class="w-full rounded-xl bg-[#0e1014] border border-np-border p-3 font-mono text-[11px] text-slate-200 focus:outline-none focus:border-np-accent/60 leading-relaxed"></textarea>
+          <textarea id="codeEditor" rows="16" spellcheck="false" class="w-full rounded-xl bg-[#060a11] border border-np-border p-3 font-mono text-[11px] text-slate-200 focus:outline-none focus:border-np-accent/60 leading-relaxed"></textarea>
           <div id="codeWarnings" class="text-[11px] text-amber-300 space-y-1"></div>
         </div>
 
@@ -261,7 +304,7 @@
             <div class="text-[11px] text-np-muted mt-1">Adds extra Cisco models (persisted in browser cache)</div>
             <input id="seedDropInput" type="file" accept=".pkt" class="hidden" />
           </label>
-          <div id="seedInspectBox" class="rounded-xl bg-[#0e1014] border border-np-border p-3 text-[11px] font-mono text-np-muted max-h-48 overflow-y-auto">
+          <div id="seedInspectBox" class="rounded-xl bg-[#060a11] border border-np-border p-3 text-[11px] font-mono text-np-muted max-h-48 overflow-y-auto">
             Built-in seed loaded (PT 9.0.1.0858 · 8 models).
           </div>
         </div>
@@ -309,7 +352,7 @@
           <div class="text-[11px] text-amber-200 font-medium">Encrypted API key locked on this device</div>
           <div class="flex items-center gap-2">
             <input id="unlockPassphraseInput" type="password" autocomplete="off" spellcheck="false" placeholder="Enter passphrase to unlock" class="flex-1 rounded-lg bg-np-card border border-np-border px-2.5 py-1.5 text-white text-xs focus:outline-none focus:border-np-accent" />
-            <button id="btnUnlockKey" type="button" class="px-3 py-1.5 rounded-lg bg-np-accent hover:bg-orange-500 text-white text-xs font-semibold transition shrink-0">Unlock</button>
+            <button id="btnUnlockKey" type="button" class="px-3 py-1.5 rounded-lg bg-np-accent hover:bg-cyan-300 text-slate-950 text-xs font-semibold transition shrink-0">Unlock</button>
           </div>
         </div>
 
@@ -382,7 +425,40 @@
         <button id="btnClearKey" class="text-xs text-rose-400 hover:underline">Clear Key</button>
         <div class="flex items-center gap-2">
           <button id="btnCancelSettings" class="px-3 py-1.5 rounded-lg bg-np-card hover:bg-np-hover text-xs text-np-muted">Cancel</button>
-          <button id="btnSaveSettings" class="px-4 py-1.5 rounded-lg bg-np-accent hover:bg-orange-500 text-xs font-semibold text-white">Save</button>
+          <button id="btnSaveSettings" class="px-4 py-1.5 rounded-lg bg-np-accent hover:bg-cyan-300 text-xs font-semibold text-slate-950">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="imageLightboxModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <button id="btnCloseLightbox" type="button" class="fixed top-4 right-4 p-2 rounded-lg bg-np-card border border-np-border text-white hover:bg-np-hover" title="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Topology diagram preview" class="max-w-[90vw] max-h-[85vh] rounded-xl border border-np-border shadow-2xl object-contain" />
+  </div>
+
+  <!-- Topology Fullscreen Modal -->
+  <div id="topoFullscreenModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full h-full max-w-6xl max-h-[90vh] rounded-2xl bg-np-sidebar border border-np-border shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 py-3 border-b border-np-border flex items-center justify-between gap-3 bg-np-panel">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="text-sm font-semibold text-white truncate">Topology Blueprint</span>
+          <span id="topoModalStats" class="px-2 py-0.5 rounded-md bg-np-bg border border-np-border text-[11px] text-np-muted whitespace-nowrap">0 devices · 0 links</span>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btnTopoModalZoomOut" type="button" class="px-2 py-1 rounded-md bg-np-card hover:bg-np-hover border border-np-border text-xs text-np-text transition" title="Zoom out">−</button>
+          <button id="btnTopoModalZoomIn" type="button" class="px-2 py-1 rounded-md bg-np-card hover:bg-np-hover border border-np-border text-xs text-np-text transition" title="Zoom in">+</button>
+          <button id="btnTopoModalFit" type="button" class="px-2.5 py-1 rounded-md bg-np-card hover:bg-np-hover border border-np-border text-xs text-np-accent font-medium transition">Fit</button>
+          <button id="btnTopoModalPorts" type="button" class="px-2.5 py-1 rounded-md bg-np-card hover:bg-np-hover border border-np-accent/50 text-xs text-np-accent font-medium transition">Ports</button>
+          <button id="btnCloseTopoModal" type="button" class="ml-1 p-1.5 rounded-lg hover:bg-np-hover text-np-muted hover:text-white transition" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="flex-1 flex flex-col lg:flex-row min-h-0">
+        <div class="flex-1 min-w-0 bg-[#060a11] relative">
+          <svg id="topoModalSvg" viewBox="0 0 960 620" class="topo-canvas w-full h-full select-none bg-[#060a11] block"></svg>
+        </div>
+        <div class="w-full lg:w-80 border-t lg:border-t-0 lg:border-l border-np-border bg-np-sidebar p-3.5 overflow-y-auto shrink-0">
+          <div id="topoModalDeviceCard" class="space-y-2.5 text-xs"></div>
         </div>
       </div>
     </div>
@@ -2146,6 +2222,8 @@ CRITICAL RULES FOR 100% WORKING PACKET TRACER CONFIGS:
 - Always configure matching switchport trunk/access VLANs on switches and matching \`encapsulation dot1Q <vlan>\` (with \`native\` for native VLAN) on routers.
 - Always set \`configurePcIp(name, false, ip, mask, gw, dns)\` for static hosts and \`configurePcIp(name, true, "", "", "", "")\` for DHCP hosts.
 - Use \`"cross"\` for router-to-router or switch-to-switch copper links, and \`"straight"\` for router-to-switch or host-to-switch links.
+- When the user attaches an image, diagram, or screenshot of a network topology, transcribe every visible device, hostname, model, port label, cable type, IP/subnet, VLAN ID, routing protocol, and spatial layout (x, y) into the \`ptbuilder\` script.
+- If a diagram omits specific IPs or port numbers, assign clean non-overlapping RFC1918 subnets and standard Cisco ports and document them in the guide.
 - Never omit the \`\`\`ptbuilder fenced block.`;
 
     function extractPtScriptFromText(rawText) {
@@ -2527,7 +2605,7 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
     const STORAGE_KEY_LABS = 'openpt_free_labs_v1';
     const STORAGE_KEY_PREFS = 'openpt_ui_prefs_v2';
     const STORAGE_KEY_MIGRATED = 'openpt_migrated_v2';
-    const SW_CACHE_NAME = 'openpt-shell-v3';
+    const SW_CACHE_NAME = 'openpt-shell-v4';
     const AI_CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
     const MODELS_CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 
@@ -2789,6 +2867,7 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       composerMode: 'ai',
       rightTab: 'artifacts',
       isBusy: false,
+      pendingImages: [],
       selectedDeviceName: null,
       compileSeq: 0,
       swStatus: 'Checking...',
@@ -3123,6 +3202,160 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       ta.style.height = Math.min(ta.scrollHeight, 160) + 'px';
     }
 
+    const MAX_IMAGES_PER_MSG = 4;
+    const MAX_IMAGE_RAW_BYTES = 15 * 1024 * 1024;
+    const MAX_IMAGE_DIM = 1600;
+
+    function openImageLightbox(dataUrl) {
+      if (typeof dataUrl !== 'string' || !dataUrl.startsWith('data:image/')) return;
+      const modal = document.getElementById('imageLightboxModal');
+      const img = document.getElementById('lightboxImg');
+      if (!modal || !img) return;
+      img.src = dataUrl;
+      modal.classList.remove('hidden');
+    }
+
+    function closeImageLightbox() {
+      const modal = document.getElementById('imageLightboxModal');
+      const img = document.getElementById('lightboxImg');
+      if (modal) modal.classList.add('hidden');
+      if (img) img.src = '';
+    }
+
+    function readBlobAsDataUrl(blob) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result || ''));
+        reader.onerror = () => reject(new Error('Failed to read image file'));
+        reader.readAsDataURL(blob);
+      });
+    }
+
+    async function processImageFile(file) {
+      if (!file || !/^image\/(png|jpeg|webp|gif)$/i.test(file.type || '')) {
+        throw new Error('Unsupported image format (use PNG, JPEG, WebP, or GIF)');
+      }
+      if (file.size > MAX_IMAGE_RAW_BYTES) {
+        throw new Error(`Image "${file.name || 'image'}" exceeds 15 MB limit`);
+      }
+
+      const objUrl = URL.createObjectURL(file);
+      try {
+        const img = await new Promise((resolve, reject) => {
+          const el = new Image();
+          el.onload = () => resolve(el);
+          el.onerror = () => reject(new Error('Could not decode image'));
+          el.src = objUrl;
+        });
+        const origW = img.naturalWidth || img.width;
+        const origH = img.naturalHeight || img.height;
+        const needsResize = origW > MAX_IMAGE_DIM || origH > MAX_IMAGE_DIM || file.size > 450 * 1024 || !/^image\/(png|jpeg)$/i.test(file.type);
+
+        let dataUrl = '';
+        let outW = origW;
+        let outH = origH;
+
+        if (!needsResize) {
+          dataUrl = await readBlobAsDataUrl(file);
+        } else {
+          const scale = Math.min(1, MAX_IMAGE_DIM / Math.max(origW, origH, 1));
+          outW = Math.max(1, Math.round(origW * scale));
+          outH = Math.max(1, Math.round(origH * scale));
+          const canvas = document.createElement('canvas');
+          canvas.width = outW;
+          canvas.height = outH;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, outW, outH);
+          if (/^image\/png$/i.test(file.type)) {
+            const pngUrl = canvas.toDataURL('image/png');
+            dataUrl = pngUrl.length < 600000 ? pngUrl : canvas.toDataURL('image/jpeg', 0.86);
+          } else {
+            dataUrl = canvas.toDataURL('image/jpeg', 0.86);
+          }
+        }
+
+        if (!dataUrl.startsWith('data:image/')) {
+          throw new Error('Invalid encoded image output');
+        }
+        const semi = dataUrl.indexOf(';');
+        const comma = dataUrl.indexOf(',');
+        const mimeType = dataUrl.slice(5, semi);
+        const base64 = dataUrl.slice(comma + 1);
+        return {
+          id: 'img-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          name: file.name || 'diagram.png',
+          mimeType,
+          base64,
+          dataUrl,
+          width: outW,
+          height: outH,
+          sizeBytes: Math.round(base64.length * 0.75)
+        };
+      } finally {
+        URL.revokeObjectURL(objUrl);
+      }
+    }
+
+    async function attachImageFiles(fileList) {
+      const files = Array.from(fileList || []).filter(f => f && /^image\//i.test(f.type || ''));
+      if (!files.length) return;
+      if (state.composerMode === 'code') {
+        setComposerMode('ai');
+      }
+      let added = 0;
+      for (const f of files) {
+        if (state.pendingImages.length >= MAX_IMAGES_PER_MSG) {
+          showToast(`Maximum ${MAX_IMAGES_PER_MSG} pictures per message`, 'info');
+          break;
+        }
+        try {
+          const item = await processImageFile(f);
+          state.pendingImages.push(item);
+          added++;
+        } catch (err) {
+          showToast(err.message, 'error');
+        }
+      }
+      if (added > 0) renderComposerImages();
+    }
+
+    function renderComposerImages() {
+      const strip = document.getElementById('composerImageStrip');
+      if (!strip) return;
+      strip.innerHTML = '';
+      if (!state.pendingImages.length) {
+        strip.classList.add('hidden');
+        return;
+      }
+      strip.classList.remove('hidden');
+      for (const item of state.pendingImages) {
+        if (!item.dataUrl || !item.dataUrl.startsWith('data:image/')) continue;
+        const wrap = document.createElement('div');
+        wrap.className = 'relative group shrink-0';
+
+        const img = document.createElement('img');
+        img.src = item.dataUrl;
+        img.alt = item.name || 'Attached diagram';
+        img.className = 'w-14 h-14 object-cover rounded-lg border border-np-border cursor-pointer';
+        img.addEventListener('click', () => openImageLightbox(item.dataUrl));
+
+        const rm = document.createElement('button');
+        rm.type = 'button';
+        rm.title = 'Remove picture';
+        rm.textContent = '×';
+        rm.className = 'absolute -top-1.5 -right-1.5 w-4 h-4 rounded-full bg-np-card border border-np-border text-[10px] leading-none text-white hover:bg-rose-500/20 flex items-center justify-center';
+        rm.addEventListener('click', (e) => {
+          e.stopPropagation();
+          state.pendingImages = state.pendingImages.filter(x => x.id !== item.id);
+          renderComposerImages();
+        });
+
+        wrap.appendChild(img);
+        wrap.appendChild(rm);
+        strip.appendChild(wrap);
+      }
+    }
+
     // =========================================================================
     // 8. COMPILER + PRE-FLIGHT VALIDATOR (.PKT & .PKZ) + BUILD CACHE
     // =========================================================================
@@ -3252,7 +3485,20 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       state.api.model = chosen;
     }
 
-    async function callAiProvider(userPrompt, labHistory, overrideBaseScript = undefined) {
+    function buildOpenAiContent(text, imgs) {
+      if (Array.isArray(imgs) && imgs.length) {
+        const parts = [{ type: 'text', text }];
+        for (const img of imgs) {
+          if (img && img.dataUrl && img.dataUrl.startsWith('data:image/')) {
+            parts.push({ type: 'image_url', image_url: { url: img.dataUrl } });
+          }
+        }
+        return parts;
+      }
+      return text;
+    }
+
+    async function callAiProvider(userPrompt, labHistory, overrideBaseScript = undefined, images = []) {
       const key = (state.api.apiKey || '').trim();
       if (!key) throw new Error('NO_KEY');
 
@@ -3262,17 +3508,39 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       const contextPrefix = baseScript
         ? `Current lab script (modify or replace based on user request):\n\`\`\`ptbuilder\n${baseScript}\n\`\`\`\n\nUser request: `
         : '';
+      const histSlice = labHistory.slice(-6);
+      let lastImgHistIdx = -1;
+      for (let i = histSlice.length - 1; i >= 0; i--) {
+        if (histSlice[i].role === 'user' && Array.isArray(histSlice[i].images) && histSlice[i].images.length) {
+          lastImgHistIdx = i;
+          break;
+        }
+      }
 
       if (state.api.provider === 'gemini') {
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:generateContent`;
         const contents = [];
-        for (const msg of labHistory.slice(-6)) {
+        histSlice.forEach((msg, i) => {
+          const parts = [{ text: msg.text }];
+          if (i === lastImgHistIdx) {
+            for (const img of msg.images) {
+              if (img && img.mimeType && img.base64) {
+                parts.push({ inline_data: { mime_type: img.mimeType, data: img.base64 } });
+              }
+            }
+          }
           contents.push({
             role: msg.role === 'assistant' ? 'model' : 'user',
-            parts: [{ text: msg.text }]
+            parts
           });
+        });
+        const curParts = [{ text: contextPrefix + userPrompt }];
+        for (const img of (images || [])) {
+          if (img && img.mimeType && img.base64) {
+            curParts.push({ inline_data: { mime_type: img.mimeType, data: img.base64 } });
+          }
         }
-        contents.push({ role: 'user', parts: [{ text: contextPrefix + userPrompt }] });
+        contents.push({ role: 'user', parts: curParts });
 
         const res = await fetch(url, {
           method: 'POST',
@@ -3304,8 +3572,11 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
         const url = parsedUrl.toString();
         const messages = [
           { role: 'system', content: MASTER_SYSTEM_PROMPT },
-          ...labHistory.slice(-6).map(m => ({ role: m.role, content: m.text })),
-          { role: 'user', content: contextPrefix + userPrompt }
+          ...histSlice.map((m, i) => ({
+            role: m.role,
+            content: buildOpenAiContent(m.text, i === lastImgHistIdx ? m.images : [])
+          })),
+          { role: 'user', content: buildOpenAiContent(contextPrefix + userPrompt, images) }
         ];
         const res = await fetch(url, {
           method: 'POST',
@@ -3527,10 +3798,22 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       if (!lab.messages.length && !hasScript && !state.isBusy) {
         const empty = document.createElement('div');
         empty.className = 'min-h-full flex flex-col items-center justify-center max-w-2xl mx-auto py-8 text-center space-y-5';
+        const starterIconFor = (p) => {
+          if (/wlc|wifi/i.test(p.id + p.title)) {
+            return `<span class="w-6 h-6 rounded-md bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg></span>`;
+          }
+          if (/ospf|wan|branch/i.test(p.id + p.title)) {
+            return `<span class="w-6 h-6 rounded-md bg-np-accent/15 text-np-accent flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 18H13a3 3 0 003-3V9a3 3 0 013-3h-1M6 15.5V9a3 3 0 013-3h6.5"/></svg></span>`;
+          }
+          return `<span class="w-6 h-6 rounded-md bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="6" rx="1.5"/><rect x="3" y="13" width="18" height="6" rx="1.5"/><path stroke-linecap="round" d="M7 8h.01M10 8h.01M7 16h.01M10 16h.01"/></svg></span>`;
+        };
         const cardsHtml = PRESET_LABS.map(p => `
-          <button data-preset="${escapeHtml(p.id)}" class="starter-card text-left rounded-xl bg-np-panel hover:bg-np-card border border-np-border hover:border-np-accent/50 p-3.5 transition group">
-            <div class="text-xs font-semibold text-white group-hover:text-np-accent transition">${escapeHtml(p.shortTitle || p.title)}</div>
-            <div class="text-[11px] text-np-muted mt-1">${escapeHtml(p.subtitle || '')}</div>
+          <button data-preset="${escapeHtml(p.id)}" class="starter-card text-left rounded-xl bg-np-panel hover:bg-np-card border border-np-border hover:border-np-accent/50 p-3.5 transition group space-y-2">
+            <div class="flex items-center gap-2">
+              ${starterIconFor(p)}
+              <div class="text-xs font-semibold text-white group-hover:text-np-accent transition truncate">${escapeHtml(p.shortTitle || p.title)}</div>
+            </div>
+            <div class="text-[11px] text-np-muted">${escapeHtml(p.subtitle || '')}</div>
           </button>
         `).join('');
         const keyHint = !state.api.apiKey ? `
@@ -3541,12 +3824,18 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
           </div>
         ` : '';
         empty.innerHTML = `
-          <div class="w-10 h-10 rounded-xl bg-np-accent/15 border border-np-accent/30 text-np-accent flex items-center justify-center">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.2 7.2L11 15.8M15.8 7.2L13 15.8M8.5 6h7"/></svg>
-          </div>
+          <svg class="w-12 h-12 drop-shadow-[0_0_16px_rgba(34,211,238,0.28)]" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.2L20.5 7.1V16.9L12 21.8L3.5 16.9V7.1L12 2.2Z" fill="#0c1929" stroke="#22d3ee" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M12 5.6L17.4 8.7L12 11.8L6.6 8.7L12 5.6Z" fill="#22d3ee" fill-opacity="0.28" stroke="#22d3ee" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M6.6 8.7V15.1L12 18.2L17.4 15.1V8.7M12 11.8V18.2" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="11.8" r="1.8" fill="#22d3ee"/>
+            <circle cx="12" cy="5.6" r="1.2" fill="#e0f2fe"/>
+            <circle cx="6.6" cy="15.1" r="1.2" fill="#34d399"/>
+            <circle cx="17.4" cy="15.1" r="1.2" fill="#34d399"/>
+          </svg>
           <div class="space-y-1.5">
-            <h2 class="text-lg font-semibold text-white tracking-tight">What lab would you like to build?</h2>
-            <p class="text-xs text-np-muted">Describe a network topology or paste code to export <code>.pkt</code> &amp; <code>.pkz</code> files.</p>
+            <h2 class="text-xl font-semibold text-white tracking-tight">Design &amp; compile Packet Tracer labs</h2>
+            <p class="text-xs text-np-muted">Describe a network topology, attach a diagram, or paste code to export <code>.pkt</code> &amp; <code>.pkz</code> files.</p>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 w-full pt-1">${cardsHtml}</div>
           ${keyHint}
@@ -3575,7 +3864,7 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
           </div>
           <div class="flex items-center gap-2">
             <button class="inline-dl-pkt px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 text-xs font-semibold transition">Download .PKT</button>
-            <button class="inline-dl-pkz px-3 py-1.5 rounded-lg bg-np-accent hover:bg-orange-500 text-white text-xs font-semibold transition">Download .PKZ</button>
+            <button class="inline-dl-pkz px-3 py-1.5 rounded-lg bg-np-accent hover:bg-cyan-300 text-slate-950 text-xs font-semibold transition">Download .PKZ</button>
           </div>
         `;
         card.querySelector('.inline-dl-pkt').addEventListener('click', triggerPktDownload);
@@ -3588,10 +3877,32 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
         const wrap = document.createElement('div');
         wrap.className = 'max-w-3xl mx-auto';
         if (msg.role === 'user') {
-          wrap.innerHTML = `
-            <div class="flex justify-end">
-              <div class="max-w-[85%] rounded-2xl bg-np-card border border-np-border px-4 py-2.5 text-sm text-white leading-relaxed whitespace-pre-wrap">${escapeHtml(msg.text)}</div>
-            </div>`;
+          const row = document.createElement('div');
+          row.className = 'flex justify-end';
+          const bubble = document.createElement('div');
+          bubble.className = 'max-w-[85%] rounded-2xl bg-np-card/90 border border-np-accent/25 px-4 py-2.5 text-sm text-white leading-relaxed space-y-2';
+          if (Array.isArray(msg.images) && msg.images.length) {
+            const imgRow = document.createElement('div');
+            imgRow.className = 'flex flex-wrap gap-2';
+            for (const im of msg.images) {
+              if (!im || typeof im.dataUrl !== 'string' || !im.dataUrl.startsWith('data:image/')) continue;
+              const thumb = document.createElement('img');
+              thumb.src = im.dataUrl;
+              thumb.alt = im.name || 'Topology diagram';
+              thumb.className = 'h-28 max-w-full rounded-lg border border-np-border object-cover cursor-pointer';
+              thumb.addEventListener('click', () => openImageLightbox(im.dataUrl));
+              imgRow.appendChild(thumb);
+            }
+            if (imgRow.childNodes.length) bubble.appendChild(imgRow);
+          }
+          if (msg.text) {
+            const txt = document.createElement('div');
+            txt.className = 'whitespace-pre-wrap';
+            txt.textContent = msg.text;
+            bubble.appendChild(txt);
+          }
+          row.appendChild(bubble);
+          wrap.appendChild(row);
         } else {
           const box = document.createElement('div');
           box.className = 'space-y-3';
@@ -3615,7 +3926,7 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
               </div>
               <div class="flex items-center gap-2">
                 <button class="inline-dl-pkt px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 text-xs font-semibold transition">Download .PKT</button>
-                <button class="inline-dl-pkz px-3 py-1.5 rounded-lg bg-np-accent hover:bg-orange-500 text-white text-xs font-semibold transition">Download .PKZ</button>
+                <button class="inline-dl-pkz px-3 py-1.5 rounded-lg bg-np-accent hover:bg-cyan-300 text-slate-950 text-xs font-semibold transition">Download .PKZ</button>
               </div>
             `;
             card.querySelector('.inline-dl-pkt').addEventListener('click', triggerPktDownload);
@@ -3720,108 +4031,682 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       }
     }
 
-    function renderTopologyPanel() {
-      const svg = document.getElementById('topoSvg');
-      svg.innerHTML = '';
-      const model = state.compiled.model;
-      if (!model) return;
-      document.getElementById('topoStatsText').textContent = `${model.devices.length} devices · ${model.links.length} links`;
+    const topoView = {
+      vb: { x: 0, y: 0, w: 960, h: 620 },
+      baseW: 960,
+      showPorts: true,
+      customPos: new Map(),
+      modelKey: ''
+    };
 
-      const devByName = new Map(model.devices.map(d => [d.name, d]));
+    function shortPortName(port) {
+      return String(port || '')
+        .replace(/^GigabitEthernet/i, 'Gi')
+        .replace(/^FastEthernet/i, 'Fa')
+        .replace(/^TenGigabitEthernet/i, 'Te')
+        .replace(/^Ethernet/i, 'Eth')
+        .replace(/^Serial/i, 'Se')
+        .replace(/^Loopback/i, 'Lo')
+        .replace(/^Vlan/i, 'Vl');
+    }
 
-      for (const l of model.links) {
-        const a = devByName.get(l.srcDev), b = devByName.get(l.dstDev);
-        if (!a || !b) continue;
-        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-        line.setAttribute('x1', a.x); line.setAttribute('y1', a.y);
-        line.setAttribute('x2', b.x); line.setAttribute('y2', b.y);
-        line.setAttribute('stroke', l.cable === 'cross' ? '#f59e0b' : '#38bdf8');
-        line.setAttribute('stroke-width', '2.5');
-        if (l.cable === 'cross') line.setAttribute('stroke-dasharray', '6 4');
-        svg.appendChild(line);
+    function extractDeviceSummary(dev) {
+      if (dev.ip) return dev.ip;
+      if (Array.isArray(dev.iosConfig) && dev.iosConfig.length) {
+        let inLoopback = false;
+        for (const raw of dev.iosConfig) {
+          const line = String(raw || '').trim();
+          if (/^interface\s+/i.test(line)) {
+            inLoopback = /^interface\s+Loopback/i.test(line);
+            continue;
+          }
+          if (inLoopback) continue;
+          const m = line.match(/^ip address\s+(\d+\.\d+\.\d+\.\d+)\s+\d/i);
+          if (m && !m[1].startsWith('127.')) return m[1];
+        }
+      }
+      if (dev.wifi) return `Wi-Fi: ${dev.wifi.ssid}`;
+      if (dev.dhcp) return 'DHCP';
+      return '';
+    }
+
+    function getDeviceCategory(model) {
+      const m = String(model || '');
+      if (/2911|1941|4321|4331|router/i.test(m)) return { kind: 'router', color: '#22d3ee', badge: 'Router' };
+      if (/2960|3560|3650|switch/i.test(m)) return { kind: 'switch', color: '#38bdf8', badge: 'Switch' };
+      if (/wlc/i.test(m)) return { kind: 'wlc', color: '#a78bfa', badge: 'WLC' };
+      if (/lap|\bap\b/i.test(m)) return { kind: 'ap', color: '#34d399', badge: 'AP' };
+      if (/server/i.test(m)) return { kind: 'server', color: '#fbbf24', badge: 'Server' };
+      if (/Laptop-PT-Wireless/i.test(m)) return { kind: 'wifi-laptop', color: '#34d399', badge: 'Wi-Fi Laptop' };
+      if (/laptop/i.test(m)) return { kind: 'laptop', color: '#94a3b8', badge: 'Laptop' };
+      return { kind: 'pc', color: '#94a3b8', badge: 'PC' };
+    }
+
+    function createSvgEl(tag, attrs = {}) {
+      const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+      for (const [k, v] of Object.entries(attrs)) {
+        el.setAttribute(k, String(v));
+      }
+      return el;
+    }
+
+    function createDeviceVectorIcon(kind, color) {
+      const g = createSvgEl('g', { transform: 'translate(0, -1)' });
+      if (kind === 'router') {
+        g.appendChild(createSvgEl('circle', { cx: 0, cy: 0, r: 13.5, fill: '#081221', stroke: color, 'stroke-width': 1.7 }));
+        g.appendChild(createSvgEl('path', {
+          d: 'M0 -10 V-3 M-2.6 -7.4 L0 -10 L2.6 -7.4 M0 10 V3 M-2.6 7.4 L0 10 L2.6 7.4 M-10 0 H-3 M-7.4 -2.6 L-10 0 L-7.4 2.6 M10 0 H3 M7.4 -2.6 L10 0 L7.4 2.6',
+          fill: 'none', stroke: color, 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round'
+        }));
+      } else if (kind === 'switch') {
+        g.appendChild(createSvgEl('rect', { x: -16, y: -9, width: 32, height: 18, rx: 3.5, fill: '#081221', stroke: color, 'stroke-width': 1.7 }));
+        g.appendChild(createSvgEl('path', {
+          d: 'M-9 -3 H9 M6 -5.5 L9 -3 L6 -0.5 M9 3 H-9 M-6 0.5 L-9 3 L-6 5.5',
+          fill: 'none', stroke: color, 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round'
+        }));
+        g.appendChild(createSvgEl('circle', { cx: -11, cy: 5.5, r: 1.1, fill: '#34d399' }));
+        g.appendChild(createSvgEl('circle', { cx: 11, cy: -5.5, r: 1.1, fill: '#34d399' }));
+      } else if (kind === 'wlc') {
+        g.appendChild(createSvgEl('rect', { x: -16, y: -8, width: 32, height: 17, rx: 3.5, fill: '#081221', stroke: color, 'stroke-width': 1.7 }));
+        g.appendChild(createSvgEl('path', { d: 'M-11 -2 H5 M-11 2.5 H1', stroke: color, 'stroke-width': 1.6, 'stroke-linecap': 'round' }));
+        g.appendChild(createSvgEl('path', { d: 'M7 -11.5 Q11 -14.5 15 -11.5 M9 -8.5 Q11 -10.5 13 -8.5', fill: 'none', stroke: '#c4b5fd', 'stroke-width': 1.4, 'stroke-linecap': 'round' }));
+        g.appendChild(createSvgEl('circle', { cx: 10.5, cy: 3, r: 1.8, fill: '#34d399' }));
+      } else if (kind === 'ap') {
+        g.appendChild(createSvgEl('ellipse', { cx: 0, cy: 5.5, rx: 14.5, ry: 5.5, fill: '#081221', stroke: color, 'stroke-width': 1.7 }));
+        g.appendChild(createSvgEl('path', {
+          d: 'M-6 -2.5 Q0 -7.5 6 -2.5 M-10 -6.5 Q0 -13.5 10 -6.5',
+          fill: 'none', stroke: color, 'stroke-width': 1.6, 'stroke-linecap': 'round'
+        }));
+        g.appendChild(createSvgEl('circle', { cx: 0, cy: 1.5, r: 1.6, fill: color }));
+      } else if (kind === 'server') {
+        g.appendChild(createSvgEl('rect', { x: -10.5, y: -13.5, width: 21, height: 27, rx: 3, fill: '#081221', stroke: color, 'stroke-width': 1.7 }));
+        g.appendChild(createSvgEl('path', { d: 'M-6 -7 H6 M-6 -1.5 H6 M-6 4 H6', stroke: color, 'stroke-width': 1.5, 'stroke-linecap': 'round' }));
+        g.appendChild(createSvgEl('circle', { cx: -5, cy: 9, r: 1.2, fill: '#34d399' }));
+        g.appendChild(createSvgEl('circle', { cx: 0, cy: 9, r: 1.2, fill: color }));
+        g.appendChild(createSvgEl('circle', { cx: 5, cy: 9, r: 1.2, fill: '#38bdf8' }));
+      } else if (kind === 'laptop' || kind === 'wifi-laptop') {
+        g.appendChild(createSvgEl('rect', { x: -12, y: -11.5, width: 24, height: 15, rx: 2, fill: '#081221', stroke: color, 'stroke-width': 1.6 }));
+        g.appendChild(createSvgEl('path', { d: 'M-15.5 5 H15.5 L12.5 10.5 H-12.5 Z', fill: '#0f172a', stroke: color, 'stroke-width': 1.5, 'stroke-linejoin': 'round' }));
+        if (kind === 'wifi-laptop') {
+          g.appendChild(createSvgEl('path', { d: 'M-4 -4 Q0 -7.5 4 -4 M-2 -2 Q0 -4 2 -2', fill: 'none', stroke: '#34d399', 'stroke-width': 1.4, 'stroke-linecap': 'round' }));
+        }
+      } else {
+        g.appendChild(createSvgEl('rect', { x: -13.5, y: -12.5, width: 27, height: 18, rx: 2.5, fill: '#081221', stroke: color, 'stroke-width': 1.6 }));
+        g.appendChild(createSvgEl('path', { d: 'M-3 5.5 L-4 10.5 M3 5.5 L4 10.5 M-8.5 10.5 H8.5', fill: 'none', stroke: color, 'stroke-width': 1.6, 'stroke-linecap': 'round' }));
+      }
+      return g;
+    }
+
+    function getDisplayCoords(model) {
+      const coords = new Map();
+      for (const d of model.devices) {
+        const custom = topoView.customPos.get(d.name);
+        coords.set(d.name, custom ? { x: custom.x, y: custom.y } : { x: Number(d.x) || 0, y: Number(d.y) || 0 });
+      }
+      for (let i = 0; i < model.devices.length; i++) {
+        const di = model.devices[i];
+        if (topoView.customPos.has(di.name)) continue;
+        for (let j = 0; j < i; j++) {
+          const dj = model.devices[j];
+          const pi = coords.get(di.name);
+          const pj = coords.get(dj.name);
+          const dx = pi.x - pj.x;
+          const dy = pi.y - pj.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 88) {
+            const angle = (i % 2 === 0 ? 1 : -1) * (Math.PI / 4);
+            pi.x = pj.x + Math.cos(angle) * 95;
+            pi.y = pj.y + Math.sin(angle) * 95;
+          }
+        }
+      }
+      return coords;
+    }
+
+    function applyTopoViewBox(svgEl) {
+      if (!svgEl) return;
+      const { x, y, w, h } = topoView.vb;
+      svgEl.setAttribute('viewBox', `${x.toFixed(1)} ${y.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+    }
+
+    function syncAllTopoViewBoxes() {
+      applyTopoViewBox(document.getElementById('topoSvg'));
+      const modal = document.getElementById('topoFullscreenModal');
+      if (modal && !modal.classList.contains('hidden')) {
+        applyTopoViewBox(document.getElementById('topoModalSvg'));
+      }
+    }
+
+    function computeAutoFitViewBox(model, svgEl, coords) {
+      const cw = svgEl && svgEl.clientWidth ? svgEl.clientWidth : (svgEl && svgEl.id === 'topoModalSvg' ? 760 : 408);
+      const ch = svgEl && svgEl.clientHeight ? svgEl.clientHeight : (svgEl && svgEl.id === 'topoModalSvg' ? 560 : 340);
+      const targetRatio = Math.max(0.6, cw / Math.max(120, ch));
+
+      if (!model || !model.devices.length) {
+        topoView.vb = { x: 0, y: 0, w: 960, h: 620 };
+        topoView.baseW = 960;
+        return;
       }
 
-      const lap = model.devices.find(d => d.model === 'LAP-PT');
-      if (lap) {
+      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      for (const d of model.devices) {
+        const p = coords.get(d.name) || { x: d.x, y: d.y };
+        if (p.x < minX) minX = p.x;
+        if (p.x > maxX) maxX = p.x;
+        if (p.y < minY) minY = p.y;
+        if (p.y > maxY) maxY = p.y;
+      }
+
+      const padX = 115;
+      const padY = 95;
+      let w = Math.max(380, (maxX - minX) + padX * 2);
+      let h = Math.max(290, (maxY - minY) + padY * 2);
+      if (w / h < targetRatio) {
+        w = h * targetRatio;
+      } else {
+        h = w / targetRatio;
+      }
+      const cx = (minX + maxX) / 2;
+      const cy = (minY + maxY) / 2;
+      topoView.vb = { x: cx - w / 2, y: cy - h / 2, w, h };
+      topoView.baseW = w;
+    }
+
+    function zoomTopology(factor) {
+      const vb = topoView.vb;
+      const minW = topoView.baseW * 0.35;
+      const maxW = topoView.baseW * 3.5;
+      const nextW = Math.min(maxW, Math.max(minW, vb.w * factor));
+      const actualFactor = nextW / vb.w;
+      const nextH = vb.h * actualFactor;
+      const cx = vb.x + vb.w / 2;
+      const cy = vb.y + vb.h / 2;
+      topoView.vb = { x: cx - nextW / 2, y: cy - nextH / 2, w: nextW, h: nextH };
+      syncAllTopoViewBoxes();
+    }
+
+    function bindTopologyInteractions(svgEl) {
+      if (!svgEl || svgEl.dataset.bound === '1') return;
+      svgEl.dataset.bound = '1';
+
+      svgEl.addEventListener('wheel', (e) => {
+        if (!state.compiled.model || !state.compiled.model.devices.length) return;
+        e.preventDefault();
+        const rect = svgEl.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const fx = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+        const fy = Math.min(1, Math.max(0, (e.clientY - rect.top) / rect.height));
+        const factor = e.deltaY < 0 ? 0.86 : 1.16;
+        const vb = topoView.vb;
+        const minW = topoView.baseW * 0.35;
+        const maxW = topoView.baseW * 3.5;
+        const nextW = Math.min(maxW, Math.max(minW, vb.w * factor));
+        const actual = nextW / vb.w;
+        const nextH = vb.h * actual;
+        const anchorX = vb.x + fx * vb.w;
+        const anchorY = vb.y + fy * vb.h;
+        topoView.vb = {
+          x: anchorX - fx * nextW,
+          y: anchorY - fy * nextH,
+          w: nextW,
+          h: nextH
+        };
+        syncAllTopoViewBoxes();
+      }, { passive: false });
+
+      svgEl.addEventListener('pointerdown', (e) => {
+        if (e.button !== 0 || e.target.closest('.topo-node')) return;
+        e.preventDefault();
+        svgEl.classList.add('dragging');
+        const startX = e.clientX;
+        const startY = e.clientY;
+        const startVb = { ...topoView.vb };
+
+        const onMove = (ev) => {
+          const rect = svgEl.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          const dx = ((ev.clientX - startX) / rect.width) * startVb.w;
+          const dy = ((ev.clientY - startY) / rect.height) * startVb.h;
+          topoView.vb.x = startVb.x - dx;
+          topoView.vb.y = startVb.y - dy;
+          syncAllTopoViewBoxes();
+        };
+
+        const onUp = () => {
+          svgEl.classList.remove('dragging');
+          window.removeEventListener('pointermove', onMove);
+          window.removeEventListener('pointerup', onUp);
+          window.removeEventListener('pointercancel', onUp);
+        };
+
+        window.addEventListener('pointermove', onMove);
+        window.addEventListener('pointerup', onUp);
+        window.addEventListener('pointercancel', onUp);
+      });
+    }
+
+    function renderTopologyIntoSvg(svg, model, coords, uid) {
+      if (!svg) return;
+      svg.innerHTML = '';
+      applyTopoViewBox(svg);
+      bindTopologyInteractions(svg);
+
+      const defs = createSvgEl('defs');
+      const pat = createSvgEl('pattern', { id: `${uid}_grid`, width: 28, height: 28, patternUnits: 'userSpaceOnUse' });
+      pat.appendChild(createSvgEl('circle', { cx: 14, cy: 14, r: 1.05, fill: '#1e2d47' }));
+      defs.appendChild(pat);
+
+      const filt = createSvgEl('filter', { id: `${uid}_glow`, x: '-35%', y: '-35%', width: '170%', height: '170%' });
+      filt.appendChild(createSvgEl('feDropShadow', { dx: 0, dy: 0, stdDeviation: 4, 'flood-color': '#22d3ee', 'flood-opacity': 0.72 }));
+      defs.appendChild(filt);
+      svg.appendChild(defs);
+
+      svg.appendChild(createSvgEl('rect', { x: -4000, y: -4000, width: 8000, height: 8000, fill: `url(#${uid}_grid)` }));
+
+      const selName = state.selectedDeviceName;
+      const linkLayer = createSvgEl('g');
+      const labelLayer = createSvgEl('g');
+      const nodeLayer = createSvgEl('g');
+      svg.appendChild(linkLayer);
+      svg.appendChild(nodeLayer);
+      svg.appendChild(labelLayer);
+
+      // Group parallel links cleanly so multi-link trunks separate visually
+      const pairGroups = new Map();
+      for (const l of model.links) {
+        const key = [l.srcDev, l.dstDev].sort().join('||');
+        if (!pairGroups.has(key)) pairGroups.set(key, []);
+        pairGroups.get(key).push(l);
+      }
+
+      const drawPortPill = (px, py, label, dimmed) => {
+        const txt = shortPortName(label);
+        if (!txt) return;
+        const pw = Math.max(26, txt.length * 5.8 + 10);
+        const pg = createSvgEl('g', { transform: `translate(${px.toFixed(1)}, ${py.toFixed(1)})`, opacity: dimmed ? 0.3 : 0.96 });
+        pg.appendChild(createSvgEl('rect', {
+          x: (-pw / 2).toFixed(1), y: -8, width: pw.toFixed(1), height: 16, rx: 4,
+          fill: '#080c14', stroke: '#22314d', 'stroke-width': 1
+        }));
+        const t = createSvgEl('text', {
+          y: 3, 'text-anchor': 'middle', fill: '#cbd5e1',
+          'font-size': 9.2, 'font-family': 'JetBrains Mono, ui-monospace, monospace'
+        });
+        t.textContent = txt;
+        pg.appendChild(t);
+        labelLayer.appendChild(pg);
+      };
+
+      for (const group of pairGroups.values()) {
+        group.forEach((l, idx) => {
+          const pa = coords.get(l.srcDev);
+          const pb = coords.get(l.dstDev);
+          if (!pa || !pb) return;
+          const dx = pb.x - pa.x;
+          const dy = pb.y - pa.y;
+          const dist = Math.max(1, Math.hypot(dx, dy));
+          const nx = -dy / dist;
+          const ny = dx / dist;
+          const offset = (idx - (group.length - 1) / 2) * 34;
+          const cx = (pa.x + pb.x) / 2 + nx * offset;
+          const cy = (pa.y + pb.y) / 2 + ny * offset;
+
+          const qPt = (t) => {
+            const mt = 1 - t;
+            return {
+              x: mt * mt * pa.x + 2 * mt * t * cx + t * t * pb.x,
+              y: mt * mt * pa.y + 2 * mt * t * cy + t * t * pb.y
+            };
+          };
+
+          const isConnected = !selName || l.srcDev === selName || l.dstDev === selName;
+          const isHighlighted = Boolean(selName && (l.srcDev === selName || l.dstDev === selName));
+          const strokeCol = l.cable === 'cross' ? '#f59e0b' : '#38bdf8';
+
+          const path = createSvgEl('path', {
+            d: `M ${pa.x.toFixed(1)} ${pa.y.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)} ${pb.x.toFixed(1)} ${pb.y.toFixed(1)}`,
+            fill: 'none',
+            stroke: strokeCol,
+            'stroke-width': isHighlighted ? 3.2 : 2.2,
+            opacity: isConnected ? 0.95 : 0.28,
+            'stroke-linecap': 'round'
+          });
+          if (l.cable === 'cross') path.setAttribute('stroke-dasharray', '6 4');
+          linkLayer.appendChild(path);
+
+          const dotDist = Math.min(34, dist * 0.25);
+          const dotT1 = Math.min(0.22, dotDist / dist);
+          const dotT2 = Math.max(0.78, 1 - dotDist / dist);
+          const d1 = qPt(dotT1);
+          const d2 = qPt(dotT2);
+          linkLayer.appendChild(createSvgEl('circle', { cx: d1.x.toFixed(1), cy: d1.y.toFixed(1), r: 3, fill: '#34d399', opacity: isConnected ? 1 : 0.3 }));
+          linkLayer.appendChild(createSvgEl('circle', { cx: d2.x.toFixed(1), cy: d2.y.toFixed(1), r: 3, fill: '#34d399', opacity: isConnected ? 1 : 0.3 }));
+
+          if (topoView.showPorts && dist > 110) {
+            const boxClearance = (vx, vy) => {
+              const ax = Math.abs(vx);
+              const tx = ax > 0.01 ? 64 / ax : Infinity;
+              const ty = vy > 0.01 ? 72 / vy : (vy < -0.01 ? 42 / (-vy) : Infinity);
+              return Math.min(tx, ty);
+            };
+            const ux = dx / dist;
+            const uy = dy / dist;
+            const c1 = boxClearance(ux, uy);
+            const c2 = boxClearance(-ux, -uy);
+            const t1 = Math.min(0.42, c1 / dist);
+            const t2 = Math.max(0.58, 1 - c2 / dist);
+            const p1 = qPt(t1);
+            const p2 = qPt(t2);
+            if (Math.hypot(p2.x - p1.x, p2.y - p1.y) >= 24) {
+              drawPortPill(p1.x, p1.y, l.srcPort, !isConnected);
+              drawPortPill(p2.x, p2.y, l.dstPort, !isConnected);
+            }
+          }
+        });
+      }
+
+      const aps = model.devices.filter(d => d.model === 'LAP-PT');
+      if (aps.length) {
         for (const d of model.devices) {
           if (d.model === 'Laptop-PT-Wireless' || d.wifi) {
-            const wl = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-            wl.setAttribute('x1', lap.x); wl.setAttribute('y1', lap.y);
-            wl.setAttribute('x2', d.x); wl.setAttribute('y2', d.y);
-            wl.setAttribute('stroke', '#34d399');
-            wl.setAttribute('stroke-width', '2');
-            wl.setAttribute('stroke-dasharray', '4 5');
-            svg.appendChild(wl);
+            const dp = coords.get(d.name);
+            if (!dp) continue;
+            let bestAp = aps[0], bestDist = Infinity;
+            for (const ap of aps) {
+              const apPos = coords.get(ap.name);
+              const dist = Math.hypot(dp.x - apPos.x, dp.y - apPos.y);
+              if (dist < bestDist) { bestDist = dist; bestAp = ap; }
+            }
+            const apPos = coords.get(bestAp.name);
+            const mx = (apPos.x + dp.x) / 2;
+            const my = (apPos.y + dp.y) / 2 - 18;
+            const isConn = !selName || bestAp.name === selName || d.name === selName;
+            linkLayer.appendChild(createSvgEl('path', {
+              d: `M ${apPos.x.toFixed(1)} ${apPos.y.toFixed(1)} Q ${mx.toFixed(1)} ${my.toFixed(1)} ${dp.x.toFixed(1)} ${dp.y.toFixed(1)}`,
+              fill: 'none',
+              stroke: '#34d399',
+              'stroke-width': selName && (bestAp.name === selName || d.name === selName) ? 2.6 : 1.9,
+              'stroke-dasharray': '4 5',
+              opacity: isConn ? 0.9 : 0.25
+            }));
           }
         }
       }
 
-      const colorFor = (m) => {
-        if (/2911|router/i.test(m)) return '#f97316';
-        if (/2960|switch/i.test(m)) return '#38bdf8';
-        if (/wlc/i.test(m)) return '#a78bfa';
-        if (/lap|ap/i.test(m)) return '#34d399';
-        if (/server/i.test(m)) return '#fbbf24';
-        return '#94a3b8';
-      };
-
       for (const d of model.devices) {
-        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-        g.setAttribute('class', 'topo-node');
-        g.setAttribute('transform', `translate(${d.x}, ${d.y})`);
+        const p = coords.get(d.name) || { x: d.x, y: d.y };
+        const cat = getDeviceCategory(d.model);
+        const isSel = selName === d.name;
 
-        const isSel = state.selectedDeviceName === d.name;
-        const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
-        rect.setAttribute('x', '-38'); rect.setAttribute('y', '-22');
-        rect.setAttribute('width', '76'); rect.setAttribute('height', '44');
-        rect.setAttribute('rx', '10');
-        rect.setAttribute('fill', '#1c1d21');
-        rect.setAttribute('stroke', isSel ? '#ffffff' : colorFor(d.model));
-        rect.setAttribute('stroke-width', isSel ? '3' : '2');
-        g.appendChild(rect);
+        const g = createSvgEl('g', {
+          class: 'topo-node',
+          transform: `translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})`
+        });
 
-        const tag = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-        tag.setAttribute('y', '-3'); tag.setAttribute('text-anchor', 'middle');
-        tag.setAttribute('fill', colorFor(d.model));
-        tag.setAttribute('font-size', '10'); tag.setAttribute('font-weight', '700');
-        tag.textContent = d.model.replace('-24TT', '').replace('Laptop-PT-Wireless', 'WiFi-Lap');
-        g.appendChild(tag);
+        if (isSel) {
+          g.appendChild(createSvgEl('rect', {
+            x: -31, y: -27, width: 62, height: 52, rx: 14,
+            fill: 'none', stroke: '#22d3ee', 'stroke-width': 2.2,
+            filter: `url(#${uid}_glow)`
+          }));
+        }
 
-        const lbl = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-        lbl.setAttribute('y', '13'); lbl.setAttribute('text-anchor', 'middle');
-        lbl.setAttribute('fill', '#f3f4f6');
-        lbl.setAttribute('font-size', '11'); lbl.setAttribute('font-weight', '600');
+        g.appendChild(createSvgEl('rect', {
+          class: 'topo-node-ring',
+          x: -26, y: -22, width: 52, height: 42, rx: 11,
+          fill: '#101827',
+          stroke: isSel ? '#ffffff' : cat.color,
+          'stroke-width': isSel ? 2.4 : 1.7,
+          'stroke-opacity': isSel ? 1 : 0.78
+        }));
+
+        g.appendChild(createDeviceVectorIcon(cat.kind, cat.color));
+
+        const subRaw = extractDeviceSummary(d);
+        const modelShort = d.model.replace('-24TT', '').replace('Laptop-PT-Wireless', 'WiFi');
+        const subText = subRaw ? `${modelShort} · ${subRaw}` : modelShort;
+        const maxChars = Math.max(d.name.length, Math.min(24, subText.length));
+        const pillW = Math.max(70, Math.min(184, maxChars * 6.3 + 18));
+
+        g.appendChild(createSvgEl('rect', {
+          x: (-pillW / 2).toFixed(1), y: 24, width: pillW.toFixed(1), height: 29, rx: 6,
+          fill: '#080c14', 'fill-opacity': 0.92,
+          stroke: isSel ? '#22d3ee' : '#1e2d47', 'stroke-width': 1
+        }));
+
+        const lbl = createSvgEl('text', {
+          y: 36.5, 'text-anchor': 'middle', fill: '#f1f5f9',
+          'font-size': 11, 'font-weight': 600,
+          'font-family': 'Inter, ui-sans-serif, system-ui, sans-serif'
+        });
         lbl.textContent = d.name;
         g.appendChild(lbl);
 
-        g.addEventListener('click', () => {
-          state.selectedDeviceName = d.name;
-          renderTopologyPanel();
+        const subEl = createSvgEl('text', {
+          y: 48, 'text-anchor': 'middle', fill: cat.color, 'fill-opacity': 0.88,
+          'font-size': 8.8, 'font-family': 'JetBrains Mono, ui-monospace, monospace'
         });
-        svg.appendChild(g);
-      }
+        subEl.textContent = subText.length > 25 ? subText.slice(0, 24) + '…' : subText;
+        g.appendChild(subEl);
 
-      const card = document.getElementById('selectedDeviceCard');
+        g.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0) return;
+          e.stopPropagation();
+          e.preventDefault();
+          const startClientX = e.clientX;
+          const startClientY = e.clientY;
+          const startPos = { ...p };
+          let dragged = false;
+          let rafId = null;
+
+          const onMove = (ev) => {
+            const dxPx = ev.clientX - startClientX;
+            const dyPx = ev.clientY - startClientY;
+            if (!dragged && Math.hypot(dxPx, dyPx) < 4) return;
+            dragged = true;
+            const rect = svg.getBoundingClientRect();
+            if (!rect.width || !rect.height) return;
+            const nextX = startPos.x + (dxPx / rect.width) * topoView.vb.w;
+            const nextY = startPos.y + (dyPx / rect.height) * topoView.vb.h;
+            topoView.customPos.set(d.name, { x: nextX, y: nextY });
+            if (!rafId) {
+              rafId = requestAnimationFrame(() => {
+                rafId = null;
+                renderTopologyPanel(false);
+              });
+            }
+          };
+
+          const onUp = () => {
+            window.removeEventListener('pointermove', onMove);
+            window.removeEventListener('pointerup', onUp);
+            window.removeEventListener('pointercancel', onUp);
+            if (!dragged) {
+              state.selectedDeviceName = state.selectedDeviceName === d.name ? null : d.name;
+              renderTopologyPanel(false);
+            }
+          };
+
+          window.addEventListener('pointermove', onMove);
+          window.addEventListener('pointerup', onUp);
+          window.addEventListener('pointercancel', onUp);
+        });
+
+        nodeLayer.appendChild(g);
+      }
+    }
+
+    function renderDeviceInspectorInto(cardEl, model) {
+      if (!cardEl) return;
+      cardEl.innerHTML = '';
       const sel = model.devices.find(d => d.name === state.selectedDeviceName);
       if (!sel) {
-        card.innerHTML = `<div class="text-np-muted">Click any device on the topology to inspect its IP, ports, and IOS running-config.</div>`;
-      } else {
-        const ipInfo = sel.ip
-          ? `IPv4: ${sel.ip} / ${sel.mask}${sel.gateway ? ` (GW ${sel.gateway})` : ''}`
-          : sel.wifi
-            ? `Wi-Fi SSID: ${sel.wifi.ssid} (${sel.wifi.security}) · DHCP`
-            : sel.dhcp ? 'IPv4: DHCP' : 'IOS / L2 Device';
-        const iosBlock = sel.iosConfig && sel.iosConfig.length
-          ? `<pre class="mt-2 p-2 rounded-lg bg-[#0d0f13] border border-np-border font-mono text-[10px] text-slate-300 max-h-40 overflow-y-auto">${escapeHtml(sel.iosConfig.join('\n'))}</pre>`
-          : '';
-        card.innerHTML = `
-          <div class="flex items-center justify-between">
-            <span class="font-semibold text-white">${escapeHtml(sel.name)}</span>
-            <span class="text-[10px] px-1.5 py-0.5 rounded bg-np-hover text-np-muted">${escapeHtml(sel.model)}</span>
-          </div>
-          <div class="text-[11px] text-emerald-300">${escapeHtml(ipInfo)}</div>
-          ${iosBlock}
-        `;
+        const hint = document.createElement('div');
+        hint.className = 'text-np-muted';
+        hint.textContent = 'Click any device on the topology to inspect its IP, ports, and IOS running-config.';
+        cardEl.appendChild(hint);
+
+        if (model.devices.length) {
+          const chips = document.createElement('div');
+          chips.className = 'flex flex-wrap gap-1.5 pt-1';
+          model.devices.slice(0, 10).forEach(d => {
+            const cat = getDeviceCategory(d.model);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-np-panel hover:bg-np-hover border border-np-border text-[11px] text-slate-200 transition';
+            const dot = document.createElement('span');
+            dot.className = 'w-2 h-2 rounded-full shrink-0';
+            dot.style.backgroundColor = cat.color;
+            const txt = document.createElement('span');
+            txt.textContent = d.name;
+            btn.appendChild(dot);
+            btn.appendChild(txt);
+            btn.addEventListener('click', () => {
+              state.selectedDeviceName = d.name;
+              renderTopologyPanel(false);
+            });
+            chips.appendChild(btn);
+          });
+          cardEl.appendChild(chips);
+        }
+        return;
+      }
+
+      const cat = getDeviceCategory(sel.model);
+      const header = document.createElement('div');
+      header.className = 'flex items-center justify-between gap-2';
+      const titleLeft = document.createElement('div');
+      titleLeft.className = 'flex items-center gap-2 min-w-0';
+      const dot = document.createElement('span');
+      dot.className = 'w-2.5 h-2.5 rounded-full shrink-0';
+      dot.style.backgroundColor = cat.color;
+      const nameSpan = document.createElement('span');
+      nameSpan.className = 'font-semibold text-white truncate';
+      nameSpan.textContent = sel.name;
+      const modelBadge = document.createElement('span');
+      modelBadge.className = 'text-[10px] px-1.5 py-0.5 rounded bg-np-hover text-np-muted shrink-0';
+      modelBadge.textContent = sel.model;
+      titleLeft.append(dot, nameSpan, modelBadge);
+      header.appendChild(titleLeft);
+
+      if (sel.iosConfig && sel.iosConfig.length) {
+        const copyBtn = document.createElement('button');
+        copyBtn.type = 'button';
+        copyBtn.className = 'px-2 py-0.5 rounded bg-np-panel hover:bg-np-hover border border-np-border text-[10px] text-np-accent font-medium shrink-0 transition';
+        copyBtn.textContent = 'Copy Config';
+        copyBtn.addEventListener('click', () => copyTextSafe(sel.iosConfig.join('\n'), `${sel.name} config`));
+        header.appendChild(copyBtn);
+      }
+      cardEl.appendChild(header);
+
+      const summary = extractDeviceSummary(sel);
+      const ipInfo = sel.ip
+        ? `IPv4: ${sel.ip} / ${sel.mask}${sel.gateway ? ` (GW ${sel.gateway})` : ''}`
+        : sel.wifi
+          ? `Wi-Fi SSID: ${sel.wifi.ssid} (${sel.wifi.security}) · DHCP`
+          : sel.dhcp
+            ? 'IPv4: DHCP'
+            : summary
+              ? `Interface IP: ${summary}`
+              : 'IOS / L2 Device';
+      const ipDiv = document.createElement('div');
+      ipDiv.className = 'text-[11px] text-emerald-300 font-mono';
+      ipDiv.textContent = ipInfo;
+      cardEl.appendChild(ipDiv);
+
+      const devLinks = model.links.filter(l => l.srcDev === sel.name || l.dstDev === sel.name);
+      if (devLinks.length) {
+        const connWrap = document.createElement('div');
+        connWrap.className = 'space-y-1 pt-0.5';
+        const connTitle = document.createElement('div');
+        connTitle.className = 'text-[10px] font-semibold uppercase tracking-wider text-np-muted';
+        connTitle.textContent = `Connections (${devLinks.length})`;
+        connWrap.appendChild(connTitle);
+
+        const connList = document.createElement('div');
+        connList.className = 'space-y-1';
+        devLinks.forEach(l => {
+          const isSrc = l.srcDev === sel.name;
+          const localPort = shortPortName(isSrc ? l.srcPort : l.dstPort);
+          const peerDev = isSrc ? l.dstDev : l.srcDev;
+          const peerPort = shortPortName(isSrc ? l.dstPort : l.srcPort);
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between px-2 py-1 rounded-md bg-[#060a11] border border-np-border/70 text-[10px] font-mono';
+          const leftTxt = document.createElement('span');
+          leftTxt.className = 'text-sky-300';
+          leftTxt.textContent = localPort;
+          const rightBtn = document.createElement('button');
+          rightBtn.type = 'button';
+          rightBtn.className = 'text-slate-200 hover:text-np-accent transition truncate';
+          rightBtn.textContent = `→ ${peerDev} (${peerPort})`;
+          rightBtn.addEventListener('click', () => {
+            state.selectedDeviceName = peerDev;
+            renderTopologyPanel(false);
+          });
+          row.append(leftTxt, rightBtn);
+          connList.appendChild(row);
+        });
+        connWrap.appendChild(connList);
+        cardEl.appendChild(connWrap);
+      }
+
+      if (sel.iosConfig && sel.iosConfig.length) {
+        const pre = document.createElement('pre');
+        pre.className = 'mt-1 p-2.5 rounded-lg bg-[#060a11] border border-np-border font-mono text-[10px] text-slate-300 max-h-48 overflow-y-auto';
+        pre.textContent = sel.iosConfig.join('\n');
+        cardEl.appendChild(pre);
+      }
+    }
+
+    function updateTopoPortButtons() {
+      const clsActive = 'px-2 py-0.5 rounded bg-np-accent/15 hover:bg-np-accent/25 border border-np-accent/50 text-np-accent font-medium transition';
+      const clsIdle = 'px-2 py-0.5 rounded bg-np-card hover:bg-np-hover border border-np-border text-np-muted hover:text-white font-medium transition';
+      const btnInline = document.getElementById('btnTopoTogglePorts');
+      if (btnInline) btnInline.className = topoView.showPorts ? clsActive : clsIdle;
+      const btnModal = document.getElementById('btnTopoModalPorts');
+      if (btnModal) {
+        btnModal.className = (topoView.showPorts ? clsActive : clsIdle).replace('py-0.5', 'py-1').replace('px-2 ', 'px-2.5 ');
+      }
+    }
+
+    function renderTopologyPanel(forceFit = false) {
+      const svg = document.getElementById('topoSvg');
+      const model = state.compiled.model;
+      if (!svg) return;
+      if (!model) {
+        svg.innerHTML = '';
+        return;
+      }
+
+      const key = `${state.activeLabId}:${model.devices.map(d => `${d.name}@${d.x},${d.y}`).join('|')}:${model.links.length}`;
+      const modelChanged = key !== topoView.modelKey;
+      if (modelChanged) {
+        topoView.modelKey = key;
+        topoView.customPos.clear();
+      }
+
+      const statsText = `${model.devices.length} devices · ${model.links.length} links`;
+      const statsEl = document.getElementById('topoStatsText');
+      if (statsEl) statsEl.textContent = statsText;
+      const modalStatsEl = document.getElementById('topoModalStats');
+      if (modalStatsEl) modalStatsEl.textContent = statsText;
+
+      const coords = getDisplayCoords(model);
+      const modal = document.getElementById('topoFullscreenModal');
+      const modalOpen = Boolean(modal && !modal.classList.contains('hidden'));
+      const fitTarget = modalOpen ? document.getElementById('topoModalSvg') : svg;
+
+      if (modelChanged || forceFit) {
+        computeAutoFitViewBox(model, fitTarget, coords);
+      }
+
+      updateTopoPortButtons();
+      renderTopologyIntoSvg(svg, model, coords, 'topoInline');
+      renderDeviceInspectorInto(document.getElementById('selectedDeviceCard'), model);
+
+      if (modalOpen) {
+        renderTopologyIntoSvg(document.getElementById('topoModalSvg'), model, coords, 'topoModal');
+        renderDeviceInspectorInto(document.getElementById('topoModalDeviceCard'), model);
       }
     }
 
@@ -3876,20 +4761,25 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       if (state.isBusy) return;
       const input = document.getElementById('composerInput');
       const text = input.value.trim();
-      if (!text) return;
+      const hasImages = state.pendingImages.length > 0;
+      if (!text && !hasImages) return;
 
       const lab = getActiveLab();
-      input.value = '';
-      resizeComposerInput();
-      state.ui.composerDraft = '';
-      saveUiPrefs();
 
       if (state.composerMode === 'code') {
+        if (!text && hasImages) {
+          showToast('Switch to AI mode to analyze pictures.', 'info');
+          return;
+        }
         const extracted = extractPtScriptFromText(text);
         if (!extracted) {
           showToast('No addDevice(...) script or JSON topology found in pasted text.', 'error');
           return;
         }
+        input.value = '';
+        resizeComposerInput();
+        state.ui.composerDraft = '';
+        saveUiPrefs();
         if (lab.title === 'New Lab' || lab.title === 'Untitled Lab') {
           lab.title = 'Compiled Lab';
           lab.slug = 'compiled-pt-lab';
@@ -3908,18 +4798,24 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       }
 
       if (!state.api.apiKey) {
-        const maybeCode = extractPtScriptFromText(text);
-        if (maybeCode) {
-          if (lab.title === 'New Lab' || lab.title === 'Untitled Lab') {
-            lab.title = 'Compiled Lab';
-            lab.slug = 'compiled-pt-lab';
+        if (text && !hasImages) {
+          const maybeCode = extractPtScriptFromText(text);
+          if (maybeCode) {
+            input.value = '';
+            resizeComposerInput();
+            state.ui.composerDraft = '';
+            saveUiPrefs();
+            if (lab.title === 'New Lab' || lab.title === 'Untitled Lab') {
+              lab.title = 'Compiled Lab';
+              lab.slug = 'compiled-pt-lab';
+            }
+            lab.messages.push({ role: 'user', text: 'Compiled pasted script.' });
+            lab.script = maybeCode;
+            lab.messages.push({ role: 'assistant', text: '### Compiled Script Ready\n\nDetected PTBuilder code and compiled your `.pkt` and `.pkz` files.', hasArtifact: true });
+            await persistLab(lab);
+            await compileActiveLab();
+            return;
           }
-          lab.messages.push({ role: 'user', text: 'Compiled pasted script.' });
-          lab.script = maybeCode;
-          lab.messages.push({ role: 'assistant', text: '### Compiled Script Ready\n\nDetected PTBuilder code and compiled your `.pkt` and `.pkz` files.', hasArtifact: true });
-          await persistLab(lab);
-          await compileActiveLab();
-          return;
         }
         openSettingsModal('api');
         if (hasEncryptedKey()) {
@@ -3930,16 +4826,31 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
         return;
       }
 
+      const attachedImages = state.pendingImages.slice();
+      const effectiveText = text || 'Recreate the exact Cisco Packet Tracer network topology shown in the attached picture(s) with complete working configurations.';
+      input.value = '';
+      resizeComposerInput();
+      state.ui.composerDraft = '';
+      saveUiPrefs();
+      state.pendingImages = [];
+      renderComposerImages();
+
       const baseScript = lab.script || '';
       const historyBefore = lab.messages.slice();
-      lab.messages.push({ role: 'user', text });
+      lab.messages.push({ role: 'user', text: effectiveText, images: attachedImages });
       if (lab.title === 'New Lab' || lab.title === 'Untitled Lab') {
-        lab.title = text.slice(0, 38) + (text.length > 38 ? '…' : '');
-        lab.slug = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 28).replace(/^-|-$/g, '') || 'ai-pt-lab';
+        if (text) {
+          lab.title = text.slice(0, 38) + (text.length > 38 ? '…' : '');
+          lab.slug = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 28).replace(/^-|-$/g, '') || 'ai-pt-lab';
+        } else {
+          lab.title = 'Diagram Lab';
+          lab.slug = 'diagram-pt-lab';
+        }
       }
 
       const modelId = document.getElementById('modelSelect').value || state.api.model || 'gemini-3.5-flash-lite';
-      const aiHash = hashString(`${state.api.provider}|${modelId}|${baseScript}|${text}`);
+      const imgSig = attachedImages.map(i => hashString(i.base64)).join(',');
+      const aiHash = hashString(`${state.api.provider}|${modelId}|${baseScript}|${effectiveText}|${imgSig}`);
 
       if (state.ui.cacheAiResponses) {
         const cachedAi = await CacheDB.get('ai_cache', aiHash);
@@ -3964,7 +4875,7 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       renderChat();
 
       try {
-        const reply = await callAiProvider(text, historyBefore, baseScript);
+        const reply = await callAiProvider(effectiveText, historyBefore, baseScript, attachedImages);
         if (state.ui.cacheAiResponses) {
           await CacheDB.put('ai_cache', {
             hash: aiHash,
@@ -4011,16 +4922,18 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       if (userMsgIdx < 0) return;
 
       const userPrompt = lab.messages[userMsgIdx].text;
+      const userImages = Array.isArray(lab.messages[userMsgIdx].images) ? lab.messages[userMsgIdx].images : [];
       const baseScript = msg.baseScript !== undefined ? msg.baseScript : '';
       const historyBefore = lab.messages.slice(0, userMsgIdx);
       const modelId = document.getElementById('modelSelect').value || state.api.model || 'gemini-3.5-flash-lite';
-      const aiHash = hashString(`${state.api.provider}|${modelId}|${baseScript}|${userPrompt.trim()}`);
+      const imgSig = userImages.map(i => hashString(i.base64)).join(',');
+      const aiHash = hashString(`${state.api.provider}|${modelId}|${baseScript}|${userPrompt.trim()}|${imgSig}`);
 
       state.isBusy = true;
       renderChat();
 
       try {
-        const reply = await callAiProvider(userPrompt, historyBefore, baseScript);
+        const reply = await callAiProvider(userPrompt, historyBefore, baseScript, userImages);
         if (state.ui.cacheAiResponses) {
           await CacheDB.put('ai_cache', {
             hash: aiHash,
@@ -4064,7 +4977,7 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
         codeBtn.className = 'px-2 py-0.5 rounded-md font-medium transition text-np-muted hover:text-white';
         if (aiCtrls) aiCtrls.classList.remove('hidden');
         if (codeCtrls) codeCtrls.classList.add('hidden');
-        ta.placeholder = 'Describe a Cisco Packet Tracer lab...';
+        ta.placeholder = 'Describe a Cisco Packet Tracer lab or paste a diagram...';
         lbl.textContent = 'Build';
       } else {
         codeBtn.className = 'px-2 py-0.5 rounded-md font-medium transition bg-np-card text-white';
@@ -4090,6 +5003,9 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       document.querySelectorAll('.ctx-pane').forEach(p => {
         p.classList.toggle('hidden', p.id !== `tab-${tab}`);
       });
+      if (tab === 'topology') {
+        requestAnimationFrame(() => renderTopologyPanel(true));
+      }
       if (persist) {
         state.ui.rightTab = tab;
         saveUiPrefs();
@@ -4239,6 +5155,8 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
       saveUiPrefs();
       await persistLab(blank);
       document.getElementById('composerInput').value = '';
+      state.pendingImages = [];
+      renderComposerImages();
       resizeComposerInput();
       setComposerMode('ai', false);
       setRightTab('artifacts', false);
@@ -4331,6 +5249,65 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
         if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleSend(); }
       });
 
+      document.getElementById('btnAttachImage').addEventListener('click', () => {
+        document.getElementById('imageFileInput').click();
+      });
+      document.getElementById('imageFileInput').addEventListener('change', async (e) => {
+        await attachImageFiles(e.target.files);
+        e.target.value = '';
+      });
+      composerEl.addEventListener('paste', async (e) => {
+        const items = Array.from(e.clipboardData?.items || []);
+        const imgFiles = items
+          .filter(it => it.kind === 'file' && /^image\//i.test(it.type || ''))
+          .map(it => it.getAsFile())
+          .filter(Boolean);
+        if (imgFiles.length) {
+          if (!e.clipboardData.getData('text/plain')) e.preventDefault();
+          await attachImageFiles(imgFiles);
+        }
+      });
+      const composerCard = document.getElementById('composerCard');
+      composerCard.addEventListener('dragover', (e) => {
+        if (e.dataTransfer && Array.from(e.dataTransfer.types || []).includes('Files')) {
+          e.preventDefault();
+          composerCard.classList.add('border-np-accent');
+        }
+      });
+      composerCard.addEventListener('dragleave', (e) => {
+        if (!composerCard.contains(e.relatedTarget)) {
+          composerCard.classList.remove('border-np-accent');
+        }
+      });
+      composerCard.addEventListener('drop', async (e) => {
+        composerCard.classList.remove('border-np-accent');
+        const files = Array.from(e.dataTransfer?.files || []).filter(f => /^image\//i.test(f.type || ''));
+        if (files.length) {
+          e.preventDefault();
+          await attachImageFiles(files);
+        }
+      });
+
+      const closeTopoModal = () => {
+        document.getElementById('topoFullscreenModal').classList.add('hidden');
+        renderTopologyPanel(false);
+      };
+
+      document.getElementById('btnCloseLightbox').addEventListener('click', closeImageLightbox);
+      document.getElementById('imageLightboxModal').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) closeImageLightbox();
+      });
+      document.getElementById('btnCloseTopoModal').addEventListener('click', closeTopoModal);
+      document.getElementById('topoFullscreenModal').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) closeTopoModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeImageLightbox();
+          if (!document.getElementById('topoFullscreenModal').classList.contains('hidden')) closeTopoModal();
+        }
+      });
+
       document.getElementById('btnQuickDownloadPkt').addEventListener('click', triggerPktDownload);
       document.getElementById('btnQuickDownloadPkz').addEventListener('click', triggerPkzDownload);
 
@@ -4350,10 +5327,27 @@ All three VLANs (\`10\`, \`20\`, \`30\`) are trunked between \`Core-R1\` and \`A
         showToast('Rebuilt .PKT & .PKZ from edited script!', 'success');
       });
 
-      document.getElementById('btnResetTopo').addEventListener('click', () => {
-        state.selectedDeviceName = null;
-        renderTopologyPanel();
+      const handleFitTopo = () => {
+        topoView.customPos.clear();
+        renderTopologyPanel(true);
+      };
+      const handleTogglePorts = () => {
+        topoView.showPorts = !topoView.showPorts;
+        renderTopologyPanel(false);
+      };
+
+      document.getElementById('btnResetTopo').addEventListener('click', handleFitTopo);
+      document.getElementById('btnTopoZoomIn').addEventListener('click', () => zoomTopology(0.8));
+      document.getElementById('btnTopoZoomOut').addEventListener('click', () => zoomTopology(1.25));
+      document.getElementById('btnTopoTogglePorts').addEventListener('click', handleTogglePorts);
+      document.getElementById('btnTopoExpand').addEventListener('click', () => {
+        document.getElementById('topoFullscreenModal').classList.remove('hidden');
+        requestAnimationFrame(() => renderTopologyPanel(true));
       });
+      document.getElementById('btnTopoModalZoomIn').addEventListener('click', () => zoomTopology(0.8));
+      document.getElementById('btnTopoModalZoomOut').addEventListener('click', () => zoomTopology(1.25));
+      document.getElementById('btnTopoModalFit').addEventListener('click', handleFitTopo);
+      document.getElementById('btnTopoModalPorts').addEventListener('click', handleTogglePorts);
 
       document.getElementById('btnToggleRight').addEventListener('click', () => {
         const panel = document.getElementById('rightPanel');
