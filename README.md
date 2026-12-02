@@ -12,6 +12,7 @@ OpenPacketTracer turns natural-language prompts, topology diagrams/screenshots, 
 2. **Run Locally:** Clone or serve this folder locally (e.g. `python3 -m http.server 8080`) and open `http://localhost:8080/` in your browser (zero external scripts, zero build tools required).
 
 ## Features
+- **Interactive Packet Simulation & Topology Walkthrough:** Send animated Ping (`ICMP`), `DHCP`, or `HTTP` probes between any two devices directly in the upgraded Topology Viewer to inspect hop-by-hop VLAN tags, WLC CAPWAP tunnels, OSPF/static routes, DHCP lease resolution, ACL drops, and guided lab walkthroughs.
 - **Picture / Diagram to Lab (Multimodal Vision):** Upload, paste (`Ctrl+V`), or drag-and-drop network topology screenshots or whiteboard diagrams into the composer (supports Gemini `inline_data` and OpenAI-compatible Vision endpoints) to transcribe devices, cabling, VLANs, and IP plans straight into `.pkt`/`.pkz`.
 - **100% Browser-Side Compiler:** Pure-JS Twofish-128 Crypto++ EAX + Qt `qCompress` `.pkt` encoder and `.pkz` archive packager—no backend server required.
 - **Free Gemini API (BYOK) + Code Mode:** Use your own free [Google AI Studio](https://aistudio.google.com/apikey) Gemini key, any OpenAI-compatible HTTPS endpoint, or paste code from any AI with zero API key.
