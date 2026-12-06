@@ -22,13 +22,6 @@ OpenPacketTracer turns natural-language prompts, topology diagrams/screenshots, 
 - **Custom `+Seed` Support:** Drop in any `.pkt` saved from your own Packet Tracer version to target that exact version or add new device models.
 - **Browser Cache & Offline Support:** IndexedDB persists your labs (including diagram thumbnails), compiled `.pkt`/`.pkz` builds, custom seeds, and optional AI response cache, paired with a lightweight Service Worker (`sw.js`) for offline app-shell caching.
 
-## Deploy Your Own Copy (Zero Build Step)
-
-### Cloudflare Pages / Netlify / Vercel
-- Fork this repository and connect it to **Cloudflare Pages**, **Netlify**, or **Vercel** (or drag and drop the repository folder into [Netlify Drop](https://app.netlify.com/drop)).
-- Leave **Build command** empty and set **Output / Publish directory** to `.` (root).
-- `_headers` (for Cloudflare Pages & Netlify) and `vercel.json` (for Vercel) are pre-configured with strict response headers (`X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`, `Permissions-Policy`) and `Cache-Control: no-cache` on `/sw.js`.
-
 ### GitHub Pages (Fork Self-Hosting)
 1. Fork this repository and go to **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
 2. Select **`main`** and **`/ (root)`**, then click **Save**.
