@@ -13,6 +13,34 @@ OpenPacketTracer turns natural-language prompts, topology diagrams/screenshots, 
 1. **Use Online (Live Site):** Open **[open-packet-tracer.pages.dev](https://open-packet-tracer.pages.dev/)** directly in your browser (zero signup, 100% client-side).
 2. **Run Locally:** Clone this repository and serve the folder locally (e.g. `python3 -m http.server 8080`), then open `http://localhost:8080/` in your browser (zero external scripts, zero build tools required).
 
+## Use as an AI Agent Skill (Claude Code, Codex, Antigravity, Cursor, OpenCode, etc.)
+
+Install [`skills/open-packet-tracer`](skills/open-packet-tracer/SKILL.md) so any compatible coding agent can offline-compile native `.pkt`/`.pkz` files, run hop-by-hop packet simulations, and inspect existing labs using a zero-dependency Node.js (>= 18) CLI.
+
+### Universal Install (`skills` CLI)
+```bash
+npx skills add rabiulrahat/open-packet-tracer
+```
+
+### Manual Install (Any Agent Harness)
+Copy `skills/open-packet-tracer/` into your agent's global or project skills folder:
+- `~/.agents/skills/open-packet-tracer` (shared cross-agent path)
+- `~/.claude/skills/open-packet-tracer` (Claude Code)
+- `~/.codex/skills/open-packet-tracer` (Codex CLI)
+- `~/.gemini/config/skills/open-packet-tracer` (Antigravity / Gemini)
+- `<project>/.agents/skills/open-packet-tracer` (workspace-scoped)
+
+### Quick CLI Usage
+```bash
+CLI="skills/open-packet-tracer/scripts/opt-cli.mjs"
+
+node "$CLI" presets
+node "$CLI" build --preset lab-roas-dhcp -o roas.pkt --pkz roas.pkz
+node "$CLI" analyze --preset lab-wlc-vlan
+node "$CLI" simulate --preset lab-wlc-vlan --from Guest-Laptop --to Admin-PC --proto icmp --expect drop
+node "$CLI" inspect roas.pkt --configs
+```
+
 ## Features
 - **Interactive Packet Simulation & Topology Walkthrough:** Send animated Ping (`ICMP`), `DHCP`, or `HTTP` probes between any two devices directly in the upgraded Topology Viewer to inspect hop-by-hop VLAN tags, WLC CAPWAP tunnels, OSPF/static routes, DHCP lease resolution, ACL drops, and guided lab walkthroughs.
 - **Picture / Diagram to Lab (Multimodal Vision):** Upload, paste (`Ctrl+V`), or drag-and-drop network topology screenshots or whiteboard diagrams into the composer (supports Gemini `inline_data` and OpenAI-compatible Vision endpoints) to transcribe devices, cabling, VLANs, and IP plans straight into `.pkt`/`.pkz`.
